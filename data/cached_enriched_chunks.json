@@ -1,0 +1,2684 @@
+{
+  "# Bảng lương năm 2024\n> Phiên bản: 3.0 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự & Tài chính_bang_luong_2024.md_combined": {
+    "enriched_text": "Đây là phần tiêu đề và thông tin phiên bản nằm ở đầu tài liệu bảng lương năm 2024.\n\n# Bảng lương năm 2024\n> Phiên bản: 3.0 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự & Tài chính",
+    "summary": "bảng lương",
+    "hypothesis_questions": [
+      "2024",
+      "phiên bản 3.0",
+      "Nhân sự",
+      "Tài chính"
+    ],
+    "auto_metadata": {
+      "source": "bang_luong_2024.md",
+      "chunk_type": "child",
+      "parent_id": "bang_luong_2024.md_parent_0",
+      "topic": "bảng lương",
+      "entities": [
+        "2024",
+        "phiên bản 3.0",
+        "Nhân sự",
+        "Tài chính"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Khung lương theo cấp bậc\n| Cấp bậc | Lương gross (VNĐ/tháng) |\n|----------|--------------------------|\n| Junior (P1-P2) | 12.000.000 - 20.000.000 |\n| Senior (P3-P4) | 20.000.000 - 35.000.000 |\n| Lead (P5) | 35.000.000 - 50.000.000 |\n| Manager (M1-M2) | 45.000.000 - 70.000.000 |_bang_luong_2024.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả chính sách lương tại tài liệu bảng lương năm 2024.\n\n## Khung lương theo cấp bậc\n| Cấp bậc | Lương gross (VNĐ/tháng) |\n|----------|--------------------------|\n| Junior (P1-P2) | 12.000.000 - 20.000.000 |\n| Senior (P3-P4) | 20.000.000 - 35.000.000 |\n| Lead (P5) | 35.000.000 - 50.000.000 |\n| Manager (M1-M2) | 45.000.000 - 70.000.000 |",
+    "summary": "chính sách lương theo cấp bậc",
+    "hypothesis_questions": [
+      "Junior",
+      "Senior",
+      "Lead",
+      "Manager",
+      "lương gross"
+    ],
+    "auto_metadata": {
+      "source": "bang_luong_2024.md",
+      "chunk_type": "child",
+      "parent_id": "bang_luong_2024.md_parent_0",
+      "topic": "chính sách lương theo cấp bậc",
+      "entities": [
+        "Junior",
+        "Senior",
+        "Lead",
+        "Manager",
+        "lương gross"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Lương thử việc\nNhân viên trong thời gian thử việc được nhận **85% lương** của cấp bậc tương ứng. Sau khi hoàn thành thử việc, lương được điều chỉnh lên 100% kể từ ngày ký hợp đồng chính thức._bang_luong_2024.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả chính sách lương tại tài liệu bảng lương năm 2024.\n\n## Lương thử việc\nNhân viên trong thời gian thử việc được nhận **85% lương** của cấp bậc tương ứng. Sau khi hoàn thành thử việc, lương được điều chỉnh lên 100% kể từ ngày ký hợp đồng chính thức.",
+    "summary": "chính sách lương thử việc",
+    "hypothesis_questions": [
+      "nhân viên",
+      "thử việc",
+      "lương",
+      "hợp đồng chính thức"
+    ],
+    "auto_metadata": {
+      "source": "bang_luong_2024.md",
+      "chunk_type": "child",
+      "parent_id": "bang_luong_2024.md_parent_0",
+      "topic": "chính sách lương thử việc",
+      "entities": [
+        "nhân viên",
+        "thử việc",
+        "lương",
+        "hợp đồng chính thức"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Điều chỉnh lương\nLương được xét tăng 2 lần/năm vào tháng 1 và tháng 7 dựa trên kết quả đánh giá hiệu suất. Mức tăng lương trung bình từ 8-15% tùy theo kết quả đánh giá và ngân sách công ty._bang_luong_2024.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần chính sách điều chỉnh lương của tài liệu bảng lương năm 2024.\n\n## Điều chỉnh lương\nLương được xét tăng 2 lần/năm vào tháng 1 và tháng 7 dựa trên kết quả đánh giá hiệu suất. Mức tăng lương trung bình từ 8-15% tùy theo kết quả đánh giá và ngân sách công ty.",
+    "summary": "chính sách tăng lương",
+    "hypothesis_questions": [
+      "lương",
+      "hiệu suất",
+      "công ty",
+      "ngân sách"
+    ],
+    "auto_metadata": {
+      "source": "bang_luong_2024.md",
+      "chunk_type": "child",
+      "parent_id": "bang_luong_2024.md_parent_0",
+      "topic": "chính sách tăng lương",
+      "entities": [
+        "lương",
+        "hiệu suất",
+        "công ty",
+        "ngân sách"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách bảo hiểm sức khỏe\n> Phiên bản: 1.5 | Ngày hiệu lực: 01/04/2024 | Phòng ban: Nhân sự ## Bảo hiểm cho nhân viên\nCông ty cung cấp gói bảo hiểm sức khỏe toàn diện qua **PVI Insurance** cho tất cả nhân viên chính thức._bao_hiem_suc_khoe.md_combined": {
+    "enriched_text": "Đây là phần mở đầu trong tài liệu về chính sách bảo hiểm sức khỏe, nêu rõ phạm vi áp dụng và đối tác cung cấp dịch vụ.\n\n# Chính sách bảo hiểm sức khỏe\n> Phiên bản: 1.5 | Ngày hiệu lực: 01/04/2024 | Phòng ban: Nhân sự ## Bảo hiểm cho nhân viên\nCông ty cung cấp gói bảo hiểm sức khỏe toàn diện qua **PVI Insurance** cho tất cả nhân viên chính thức.",
+    "summary": "bảo hiểm sức khỏe",
+    "hypothesis_questions": [
+      "PVI Insurance",
+      "Nhân sự",
+      "nhân viên chính thức"
+    ],
+    "auto_metadata": {
+      "source": "bao_hiem_suc_khoe.md",
+      "chunk_type": "child",
+      "parent_id": "bao_hiem_suc_khoe.md_parent_0",
+      "topic": "bảo hiểm sức khỏe",
+      "entities": [
+        "PVI Insurance",
+        "Nhân sự",
+        "nhân viên chính thức"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Hạn mức bảo hiểm: **200.000.000 VNĐ/năm** bao gồm nội trú, ngoại trú và nha khoa. ## Gói gia đình\nNhân viên có thể đăng ký thêm gói bảo hiểm cho người thân (vợ/chồng, con dưới 18 tuổi) với hạn mức **50.000.000 VNĐ/năm/người**._bao_hiem_suc_khoe.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả các quyền lợi bảo hiểm sức khỏe và gói mở rộng cho gia đình trong tài liệu về chính sách phúc lợi.\n\nHạn mức bảo hiểm: **200.000.000 VNĐ/năm** bao gồm nội trú, ngoại trú và nha khoa. ## Gói gia đình\nNhân viên có thể đăng ký thêm gói bảo hiểm cho người thân (vợ/chồng, con dưới 18 tuổi) với hạn mức **50.000.000 VNĐ/năm/người**.",
+    "summary": "Bảo hiểm sức khỏe và gói gia đình",
+    "hypothesis_questions": [
+      "200.000.000 VNĐ",
+      "50.000.000 VNĐ",
+      "nội trú",
+      "ngoại trú",
+      "nha khoa",
+      "vợ/chồng",
+      "con dưới 18 tuổi"
+    ],
+    "auto_metadata": {
+      "source": "bao_hiem_suc_khoe.md",
+      "chunk_type": "child",
+      "parent_id": "bao_hiem_suc_khoe.md_parent_0",
+      "topic": "Bảo hiểm sức khỏe và gói gia đình",
+      "entities": [
+        "200.000.000 VNĐ",
+        "50.000.000 VNĐ",
+        "nội trú",
+        "ngoại trú",
+        "nha khoa",
+        "vợ/chồng",
+        "con dưới 18 tuổi"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Chi phí gói gia đình: công ty hỗ trợ 50%, nhân viên đóng 50% qua khấu trừ lương hàng tháng. ## Quy trình sử dụng\nNhân viên xuất trình thẻ bảo hiểm PVI tại các bệnh viện/phòng khám trong danh sách liên kết._bao_hiem_suc_khoe.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả về chi phí và quy trình sử dụng bảo hiểm sức khỏe của công ty.\n\nChi phí gói gia đình: công ty hỗ trợ 50%, nhân viên đóng 50% qua khấu trừ lương hàng tháng. ## Quy trình sử dụng\nNhân viên xuất trình thẻ bảo hiểm PVI tại các bệnh viện/phòng khám trong danh sách liên kết.",
+    "summary": "bảo hiểm sức khỏe nhân viên",
+    "hypothesis_questions": [
+      "PVI",
+      "gói gia đình",
+      "công ty",
+      "nhân viên",
+      "bệnh viện",
+      "phòng khám"
+    ],
+    "auto_metadata": {
+      "source": "bao_hiem_suc_khoe.md",
+      "chunk_type": "child",
+      "parent_id": "bao_hiem_suc_khoe.md_parent_0",
+      "topic": "bảo hiểm sức khỏe nhân viên",
+      "entities": [
+        "PVI",
+        "gói gia đình",
+        "công ty",
+        "nhân viên",
+        "bệnh viện",
+        "phòng khám"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Trường hợp khám ngoài danh sách, nhân viên thanh toán trước và nộp hồ sơ bồi hoàn trong vòng 30 ngày. Thời gian xử lý bồi hoàn: 10-15 ngày làm việc._bao_hiem_suc_khoe.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn quy trình bồi hoàn chi phí khám chữa bệnh không nằm trong danh sách chỉ định của chính sách bảo hiểm sức khỏe.\n\nTrường hợp khám ngoài danh sách, nhân viên thanh toán trước và nộp hồ sơ bồi hoàn trong vòng 30 ngày. Thời gian xử lý bồi hoàn: 10-15 ngày làm việc.",
+    "summary": "bảo hiểm sức khỏe",
+    "hypothesis_questions": [
+      "nhân viên",
+      "danh sách khám",
+      "bồi hoàn",
+      "hồ sơ",
+      "ngày làm việc"
+    ],
+    "auto_metadata": {
+      "source": "bao_hiem_suc_khoe.md",
+      "chunk_type": "child",
+      "parent_id": "bao_hiem_suc_khoe.md_parent_0",
+      "topic": "bảo hiểm sức khỏe",
+      "entities": [
+        "nhân viên",
+        "danh sách khám",
+        "bồi hoàn",
+        "hồ sơ",
+        "ngày làm việc"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Quy trình xử lý sự cố bảo mật\n> Phiên bản: 1.1 | Ngày hiệu lực: 01/05/2024 | Phòng ban: CNTT & An ninh thông tin_bao_mat_su_co.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần tiêu đề và thông tin mô tả tài liệu trong file bao_mat_su_co.md.\n\n# Quy trình xử lý sự cố bảo mật\n> Phiên bản: 1.1 | Ngày hiệu lực: 01/05/2024 | Phòng ban: CNTT & An ninh thông tin",
+    "summary": "xử lý sự cố bảo mật",
+    "hypothesis_questions": [
+      "CNTT & An ninh thông tin",
+      "quy trình",
+      "sự cố bảo mật"
+    ],
+    "auto_metadata": {
+      "source": "bao_mat_su_co.md",
+      "chunk_type": "child",
+      "parent_id": "bao_mat_su_co.md_parent_0",
+      "topic": "xử lý sự cố bảo mật",
+      "entities": [
+        "CNTT & An ninh thông tin",
+        "quy trình",
+        "sự cố bảo mật"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Báo cáo sự cố\nKhi phát hiện hoặc nghi ngờ sự cố bảo mật, nhân viên **phải báo cáo trong vòng 1 giờ** qua email **helpdesk@cty.vn** hoặc hotline CNTT nội bộ (ext. 9999)._bao_mat_su_co.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn quy trình xử lý sự cố bảo mật của tài liệu về an toàn thông tin.\n\n## Báo cáo sự cố\nKhi phát hiện hoặc nghi ngờ sự cố bảo mật, nhân viên **phải báo cáo trong vòng 1 giờ** qua email **helpdesk@cty.vn** hoặc hotline CNTT nội bộ (ext. 9999).",
+    "summary": "báo cáo sự cố bảo mật",
+    "hypothesis_questions": [
+      "helpdesk@cty.vn",
+      "hotline CNTT",
+      "nhân viên"
+    ],
+    "auto_metadata": {
+      "source": "bao_mat_su_co.md",
+      "chunk_type": "child",
+      "parent_id": "bao_mat_su_co.md_parent_0",
+      "topic": "báo cáo sự cố bảo mật",
+      "entities": [
+        "helpdesk@cty.vn",
+        "hotline CNTT",
+        "nhân viên"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Tuyệt đối **không tự ý xử lý malware** hoặc tìm cách khắc phục mà không có sự hướng dẫn của đội CNTT._bao_mat_su_co.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn ứng phó sự cố bảo mật của tài liệu.\n\nTuyệt đối **không tự ý xử lý malware** hoặc tìm cách khắc phục mà không có sự hướng dẫn của đội CNTT.",
+    "summary": "xử lý sự cố bảo mật",
+    "hypothesis_questions": [
+      "CNTT",
+      "malware",
+      "sự cố"
+    ],
+    "auto_metadata": {
+      "source": "bao_mat_su_co.md",
+      "chunk_type": "child",
+      "parent_id": "bao_mat_su_co.md_parent_0",
+      "topic": "xử lý sự cố bảo mật",
+      "entities": [
+        "CNTT",
+        "malware",
+        "sự cố"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Phân loại sự cố\n- **Nghiêm trọng**: rò rỉ dữ liệu Bí mật/Tối mật, tấn công ransomware → xử lý trong 2 giờ\n- **Cao**: phishing thành công, tài khoản bị chiếm → xử lý trong 4 giờ\n- **Trung bình**: phát hiện malware trên 1 máy, truy cập trái phép → xử lý trong 8 giờ\n- **Thấp**: email spam, cảnh báo antivirus tự động → xử lý trong 24 giờ_bao_mat_su_co.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả quy trình phân loại sự cố an toàn thông tin của tài liệu về bảo mật sự cố.\n\n## Phân loại sự cố\n- **Nghiêm trọng**: rò rỉ dữ liệu Bí mật/Tối mật, tấn công ransomware → xử lý trong 2 giờ\n- **Cao**: phishing thành công, tài khoản bị chiếm → xử lý trong 4 giờ\n- **Trung bình**: phát hiện malware trên 1 máy, truy cập trái phép → xử lý trong 8 giờ\n- **Thấp**: email spam, cảnh báo antivirus tự động → xử lý trong 24 giờ",
+    "summary": "phân loại sự cố bảo mật",
+    "hypothesis_questions": [
+      "rò rỉ dữ liệu",
+      "ransomware",
+      "phishing",
+      "malware",
+      "truy cập trái phép",
+      "antivirus"
+    ],
+    "auto_metadata": {
+      "source": "bao_mat_su_co.md",
+      "chunk_type": "child",
+      "parent_id": "bao_mat_su_co.md_parent_0",
+      "topic": "phân loại sự cố bảo mật",
+      "entities": [
+        "rò rỉ dữ liệu",
+        "ransomware",
+        "phishing",
+        "malware",
+        "truy cập trái phép",
+        "antivirus"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Trách nhiệm\nKhông báo cáo sự cố hoặc tự ý xử lý sẽ bị xem là vi phạm nghiêm trọng quy chế bảo mật và có thể bị kỷ luật theo mức cảnh cáo hoặc sa thải._bao_mat_su_co.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần Trách nhiệm của tài liệu về quy trình xử lý sự cố bảo mật.\n\n## Trách nhiệm\nKhông báo cáo sự cố hoặc tự ý xử lý sẽ bị xem là vi phạm nghiêm trọng quy chế bảo mật và có thể bị kỷ luật theo mức cảnh cáo hoặc sa thải.",
+    "summary": "bảo mật thông tin",
+    "hypothesis_questions": [
+      "sự cố",
+      "báo cáo",
+      "kỷ luật",
+      "quy chế bảo mật"
+    ],
+    "auto_metadata": {
+      "source": "bao_mat_su_co.md",
+      "chunk_type": "child",
+      "parent_id": "bao_mat_su_co.md_parent_0",
+      "topic": "bảo mật thông tin",
+      "entities": [
+        "sự cố",
+        "báo cáo",
+        "kỷ luật",
+        "quy chế bảo mật"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Quy trình chi phí và hoàn ứng\n> Phiên bản: 1.3 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Tài chính ## Thời hạn nộp hồ sơ\nNhân viên phải nộp hồ sơ hoàn ứng chi phí trong vòng **7 ngày** kể từ ngày phát sinh chi phí._chi_phi_expense.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần mô tả thời hạn nộp hồ sơ trong tài liệu về quy trình chi phí và hoàn ứng.\n\n# Quy trình chi phí và hoàn ứng\n> Phiên bản: 1.3 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Tài chính ## Thời hạn nộp hồ sơ\nNhân viên phải nộp hồ sơ hoàn ứng chi phí trong vòng **7 ngày** kể từ ngày phát sinh chi phí.",
+    "summary": "quy trình hoàn ứng chi phí",
+    "hypothesis_questions": [
+      "nhân viên",
+      "Phòng Tài chính",
+      "7 ngày",
+      "01/01/2024"
+    ],
+    "auto_metadata": {
+      "source": "chi_phi_expense.md",
+      "chunk_type": "child",
+      "parent_id": "chi_phi_expense.md_parent_0",
+      "topic": "quy trình hoàn ứng chi phí",
+      "entities": [
+        "nhân viên",
+        "Phòng Tài chính",
+        "7 ngày",
+        "01/01/2024"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Hồ sơ nộp trễ quá 30 ngày sẽ không được xử lý, trừ trường hợp đặc biệt có giải trình của trưởng phòng. ## Chứng từ yêu cầu\nMọi chi phí **trên 200.000 VNĐ** phải có **hóa đơn hoặc biên lai** hợp lệ._chi_phi_expense.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về thời hạn và chứng từ chi phí trong tài liệu chi_phi_expense.md\n\nHồ sơ nộp trễ quá 30 ngày sẽ không được xử lý, trừ trường hợp đặc biệt có giải trình của trưởng phòng. ## Chứng từ yêu cầu\nMọi chi phí **trên 200.000 VNĐ** phải có **hóa đơn hoặc biên lai** hợp lệ.",
+    "summary": "quy định chi phí",
+    "hypothesis_questions": [
+      "hóa đơn",
+      "biên lai",
+      "trưởng phòng",
+      "200.000 VNĐ",
+      "30 ngày"
+    ],
+    "auto_metadata": {
+      "source": "chi_phi_expense.md",
+      "chunk_type": "child",
+      "parent_id": "chi_phi_expense.md_parent_0",
+      "topic": "quy định chi phí",
+      "entities": [
+        "hóa đơn",
+        "biên lai",
+        "trưởng phòng",
+        "200.000 VNĐ",
+        "30 ngày"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Chi phí dưới 200.000 VNĐ có thể khai báo không cần hóa đơn nhưng phải ghi rõ mục đích và ngày phát sinh. ## Phê duyệt\nTất cả chi phí cần được phê duyệt bởi **quản lý trực tiếp** trước khi nộp phòng Tài chính._chi_phi_expense.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về chi phí và phê duyệt trong tài liệu chi_phi_expense.md\n\nChi phí dưới 200.000 VNĐ có thể khai báo không cần hóa đơn nhưng phải ghi rõ mục đích và ngày phát sinh. ## Phê duyệt\nTất cả chi phí cần được phê duyệt bởi **quản lý trực tiếp** trước khi nộp phòng Tài chính.",
+    "summary": "quy trình chi phí",
+    "hypothesis_questions": [
+      "phòng Tài chính",
+      "quản lý trực tiếp"
+    ],
+    "auto_metadata": {
+      "source": "chi_phi_expense.md",
+      "chunk_type": "child",
+      "parent_id": "chi_phi_expense.md_parent_0",
+      "topic": "quy trình chi phí",
+      "entities": [
+        "phòng Tài chính",
+        "quản lý trực tiếp"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Thời gian xử lý hoàn ứng: 5-10 ngày làm việc sau khi hồ sơ đầy đủ và được phê duyệt. ## Lưu ý\nChi phí công tác phải tuân theo Chính sách công tác phí riêng._chi_phi_expense.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần lưu ý về quy trình hoàn ứng chi phí công tác trong tài liệu chi_phi_expense.md\n\nThời gian xử lý hoàn ứng: 5-10 ngày làm việc sau khi hồ sơ đầy đủ và được phê duyệt. ## Lưu ý\nChi phí công tác phải tuân theo Chính sách công tác phí riêng.",
+    "summary": "hoàn ứng chi phí",
+    "hypothesis_questions": [
+      "hồ sơ",
+      "phê duyệt",
+      "chi phí công tác",
+      "chính sách công tác phí"
+    ],
+    "auto_metadata": {
+      "source": "chi_phi_expense.md",
+      "chunk_type": "child",
+      "parent_id": "chi_phi_expense.md_parent_0",
+      "topic": "hoàn ứng chi phí",
+      "entities": [
+        "hồ sơ",
+        "phê duyệt",
+        "chi phí công tác",
+        "chính sách công tác phí"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Hai chính sách cùng áp dụng: chi phí công tác theo định mức công tác phí, chi phí khác theo quy trình hoàn ứng chung._chi_phi_expense.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả chính sách quản lý chi phí tại tài liệu chi_phi_expense.md.\n\nHai chính sách cùng áp dụng: chi phí công tác theo định mức công tác phí, chi phí khác theo quy trình hoàn ứng chung.",
+    "summary": "quản lý chi phí và hoàn ứng",
+    "hypothesis_questions": [
+      "công tác phí",
+      "quy trình hoàn ứng chung",
+      "định mức"
+    ],
+    "auto_metadata": {
+      "source": "chi_phi_expense.md",
+      "chunk_type": "child",
+      "parent_id": "chi_phi_expense.md_parent_0",
+      "topic": "quản lý chi phí và hoàn ứng",
+      "entities": [
+        "công tác phí",
+        "quy trình hoàn ứng chung",
+        "định mức"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách công tác phí\n> Phiên bản: 1.5 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Tài chính_cong_tac_phi.md_combined": {
+    "enriched_text": "Đây là phần tiêu đề và thông tin đầu trang của tài liệu 'cong_tac_phi.md', cung cấp thông tin tổng quan về chính sách.\n\n# Chính sách công tác phí\n> Phiên bản: 1.5 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Tài chính",
+    "summary": "chính sách công tác phí",
+    "hypothesis_questions": [
+      "Phòng Tài chính",
+      "01/01/2024",
+      "Phiên bản 1.5"
+    ],
+    "auto_metadata": {
+      "source": "cong_tac_phi.md",
+      "chunk_type": "child",
+      "parent_id": "cong_tac_phi.md_parent_0",
+      "topic": "chính sách công tác phí",
+      "entities": [
+        "Phòng Tài chính",
+        "01/01/2024",
+        "Phiên bản 1.5"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Công tác trong nước\n- **Phụ cấp ngày**: **800.000 VNĐ/ngày** (bao gồm ăn uống và di chuyển nội thành)\n- **Khách sạn**: tối đa **1.200.000 VNĐ/đêm**, thanh toán theo hóa đơn thực tế\n- **Vé máy bay**: hạng phổ thông, đặt trước ít nhất 5 ngày._cong_tac_phi.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về chính sách công tác phí trong nước của tài liệu.\n\n## Công tác trong nước\n- **Phụ cấp ngày**: **800.000 VNĐ/ngày** (bao gồm ăn uống và di chuyển nội thành)\n- **Khách sạn**: tối đa **1.200.000 VNĐ/đêm**, thanh toán theo hóa đơn thực tế\n- **Vé máy bay**: hạng phổ thông, đặt trước ít nhất 5 ngày.",
+    "summary": "chính sách công tác phí",
+    "hypothesis_questions": [
+      "phụ cấp ngày",
+      "khách sạn",
+      "vé máy bay",
+      "công tác trong nước"
+    ],
+    "auto_metadata": {
+      "source": "cong_tac_phi.md",
+      "chunk_type": "child",
+      "parent_id": "cong_tac_phi.md_parent_0",
+      "topic": "chính sách công tác phí",
+      "entities": [
+        "phụ cấp ngày",
+        "khách sạn",
+        "vé máy bay",
+        "công tác trong nước"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Cấp Manager trở lên được bay hạng thương gia cho chặng trên 2 giờ_cong_tac_phi.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về chính sách đi lại và công tác phí cho nhân viên.\n\nCấp Manager trở lên được bay hạng thương gia cho chặng trên 2 giờ",
+    "summary": "chính sách công tác phí",
+    "hypothesis_questions": [
+      "Manager",
+      "hạng thương gia",
+      "chuyến bay"
+    ],
+    "auto_metadata": {
+      "source": "cong_tac_phi.md",
+      "chunk_type": "child",
+      "parent_id": "cong_tac_phi.md_parent_0",
+      "topic": "chính sách công tác phí",
+      "entities": [
+        "Manager",
+        "hạng thương gia",
+        "chuyến bay"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Công tác nước ngoài\n- Phụ cấp ngày theo quốc gia, thông thường 80-120 USD/ngày\n- Khách sạn tối đa 150 USD/đêm (thành phố lớn: 200 USD/đêm)\n- Bảo hiểm du lịch quốc tế bắt buộc, do công ty chi trả_cong_tac_phi.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về chính sách công tác phí nước ngoài của tài liệu.\n\n## Công tác nước ngoài\n- Phụ cấp ngày theo quốc gia, thông thường 80-120 USD/ngày\n- Khách sạn tối đa 150 USD/đêm (thành phố lớn: 200 USD/đêm)\n- Bảo hiểm du lịch quốc tế bắt buộc, do công ty chi trả",
+    "summary": "công tác phí nước ngoài",
+    "hypothesis_questions": [
+      "phụ cấp",
+      "khách sạn",
+      "bảo hiểm du lịch quốc tế"
+    ],
+    "auto_metadata": {
+      "source": "cong_tac_phi.md",
+      "chunk_type": "child",
+      "parent_id": "cong_tac_phi.md_parent_0",
+      "topic": "công tác phí nước ngoài",
+      "entities": [
+        "phụ cấp",
+        "khách sạn",
+        "bảo hiểm du lịch quốc tế"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Quy trình thanh toán\nHồ sơ thanh toán công tác phí phải nộp trong vòng **7 ngày** sau khi kết thúc chuyến công tác. Hồ sơ bao gồm: phiếu công tác đã phê duyệt, boarding pass, hóa đơn khách sạn, các chứng từ khác._cong_tac_phi.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy trình thanh toán của tài liệu về công tác phí.\n\n## Quy trình thanh toán\nHồ sơ thanh toán công tác phí phải nộp trong vòng **7 ngày** sau khi kết thúc chuyến công tác. Hồ sơ bao gồm: phiếu công tác đã phê duyệt, boarding pass, hóa đơn khách sạn, các chứng từ khác.",
+    "summary": "quy trình thanh toán công tác phí",
+    "hypothesis_questions": [
+      "phiếu công tác",
+      "boarding pass",
+      "hóa đơn khách sạn",
+      "chứng từ"
+    ],
+    "auto_metadata": {
+      "source": "cong_tac_phi.md",
+      "chunk_type": "child",
+      "parent_id": "cong_tac_phi.md_parent_0",
+      "topic": "quy trình thanh toán công tác phí",
+      "entities": [
+        "phiếu công tác",
+        "boarding pass",
+        "hóa đơn khách sạn",
+        "chứng từ"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Quy trình đánh giá hiệu suất\n> Phiên bản: 2.0 | Ngày hiệu lực: 01/06/2024 | Phòng ban: Nhân sự ## Chu kỳ đánh giá\nĐánh giá hiệu suất được thực hiện **2 lần/năm** vào tháng 6 và tháng 12._danh_gia_hieu_suat.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần mở đầu của tài liệu về quy trình đánh giá hiệu suất.\n\n# Quy trình đánh giá hiệu suất\n> Phiên bản: 2.0 | Ngày hiệu lực: 01/06/2024 | Phòng ban: Nhân sự ## Chu kỳ đánh giá\nĐánh giá hiệu suất được thực hiện **2 lần/năm** vào tháng 6 và tháng 12.",
+    "summary": "quy trình đánh giá hiệu suất",
+    "hypothesis_questions": [
+      "Nhân sự",
+      "tháng 6",
+      "tháng 12"
+    ],
+    "auto_metadata": {
+      "source": "danh_gia_hieu_suat.md",
+      "chunk_type": "child",
+      "parent_id": "danh_gia_hieu_suat.md_parent_0",
+      "topic": "quy trình đánh giá hiệu suất",
+      "entities": [
+        "Nhân sự",
+        "tháng 6",
+        "tháng 12"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Kết quả đánh giá giữa năm (tháng 6) dùng để điều chỉnh mục tiêu, kết quả cuối năm (tháng 12) dùng để xét tăng lương và thưởng._danh_gia_hieu_suat.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy trình đánh giá hiệu suất hàng năm.\n\nKết quả đánh giá giữa năm (tháng 6) dùng để điều chỉnh mục tiêu, kết quả cuối năm (tháng 12) dùng để xét tăng lương và thưởng.",
+    "summary": "đánh giá hiệu suất",
+    "hypothesis_questions": [
+      "đánh giá giữa năm",
+      "đánh giá cuối năm",
+      "tăng lương",
+      "thưởng"
+    ],
+    "auto_metadata": {
+      "source": "danh_gia_hieu_suat.md",
+      "chunk_type": "child",
+      "parent_id": "danh_gia_hieu_suat.md_parent_0",
+      "topic": "đánh giá hiệu suất",
+      "entities": [
+        "đánh giá giữa năm",
+        "đánh giá cuối năm",
+        "tăng lương",
+        "thưởng"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Cơ cấu đánh giá\n- **KPI cá nhân**: chiếm **70%** tổng điểm, do quản lý trực tiếp đánh giá dựa trên mục tiêu đã thống nhất đầu kỳ\n- **Peer review**: chiếm **30%** tổng điểm, do 3-5 đồng nghiệp đánh giá về tinh thần hợp tác, giao tiếp và chuyên môn_danh_gia_hieu_suat.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả cơ cấu tính điểm đánh giá hiệu suất làm việc tại công ty.\n\n## Cơ cấu đánh giá\n- **KPI cá nhân**: chiếm **70%** tổng điểm, do quản lý trực tiếp đánh giá dựa trên mục tiêu đã thống nhất đầu kỳ\n- **Peer review**: chiếm **30%** tổng điểm, do 3-5 đồng nghiệp đánh giá về tinh thần hợp tác, giao tiếp và chuyên môn",
+    "summary": "đánh giá hiệu suất",
+    "hypothesis_questions": [
+      "KPI cá nhân",
+      "peer review",
+      "quản lý trực tiếp",
+      "đồng nghiệp"
+    ],
+    "auto_metadata": {
+      "source": "danh_gia_hieu_suat.md",
+      "chunk_type": "child",
+      "parent_id": "danh_gia_hieu_suat.md_parent_0",
+      "topic": "đánh giá hiệu suất",
+      "entities": [
+        "KPI cá nhân",
+        "peer review",
+        "quản lý trực tiếp",
+        "đồng nghiệp"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Thang điểm\n| Xếp loại | Điểm | Mô tả |\n|-----------|-------|--------|\n| Xuất sắc | 4.5-5.0 | Vượt xa kỳ vọng |\n| Tốt | 3.5-4.4 | Đáp ứng và vượt kỳ vọng |\n| Đạt | 2.5-3.4 | Đáp ứng kỳ vọng cơ bản |\n| Cần cải thiện | <2.5 | Chưa đáp ứng kỳ vọng |_danh_gia_hieu_suat.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả thang điểm đánh giá hiệu suất làm việc tại tài liệu đánh giá hiệu suất.\n\n## Thang điểm\n| Xếp loại | Điểm | Mô tả |\n|-----------|-------|--------|\n| Xuất sắc | 4.5-5.0 | Vượt xa kỳ vọng |\n| Tốt | 3.5-4.4 | Đáp ứng và vượt kỳ vọng |\n| Đạt | 2.5-3.4 | Đáp ứng kỳ vọng cơ bản |\n| Cần cải thiện | <2.5 | Chưa đáp ứng kỳ vọng |",
+    "summary": "đánh giá hiệu suất",
+    "hypothesis_questions": [
+      "xếp loại",
+      "thang điểm",
+      "hiệu suất",
+      "kỳ vọng"
+    ],
+    "auto_metadata": {
+      "source": "danh_gia_hieu_suat.md",
+      "chunk_type": "child",
+      "parent_id": "danh_gia_hieu_suat.md_parent_0",
+      "topic": "đánh giá hiệu suất",
+      "entities": [
+        "xếp loại",
+        "thang điểm",
+        "hiệu suất",
+        "kỳ vọng"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách đào tạo nội bộ\n> Phiên bản: 1.3 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự & Đào tạo ## Yêu cầu đào tạo\nMỗi phòng ban phải tổ chức tối thiểu **2 buổi đào tạo/quý** về chuyên môn hoặc kỹ năng mềm._dao_tao_noi_bo.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần đầu tài liệu 'dao_tao_noi_bo.md', trình bày yêu cầu cốt lõi của chính sách đào tạo nội bộ.\n\n# Chính sách đào tạo nội bộ\n> Phiên bản: 1.3 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự & Đào tạo ## Yêu cầu đào tạo\nMỗi phòng ban phải tổ chức tối thiểu **2 buổi đào tạo/quý** về chuyên môn hoặc kỹ năng mềm.",
+    "summary": "đào tạo nội bộ",
+    "hypothesis_questions": [
+      "Nhân sự & Đào tạo",
+      "phòng ban",
+      "chính sách"
+    ],
+    "auto_metadata": {
+      "source": "dao_tao_noi_bo.md",
+      "chunk_type": "child",
+      "parent_id": "dao_tao_noi_bo.md_parent_0",
+      "topic": "đào tạo nội bộ",
+      "entities": [
+        "Nhân sự & Đào tạo",
+        "phòng ban",
+        "chính sách"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nhân viên mới (trong 6 tháng đầu) **bắt buộc** tham gia tất cả các buổi đào tạo của phòng ban. ## Ngân sách đào tạo\nCông ty dành ngân sách đào tạo **5.000.000 VNĐ/người/năm** cho các khóa học bên ngoài._dao_tao_noi_bo.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định đào tạo nội bộ và ngân sách đào tạo của tài liệu hướng dẫn nhân sự.\n\nNhân viên mới (trong 6 tháng đầu) **bắt buộc** tham gia tất cả các buổi đào tạo của phòng ban. ## Ngân sách đào tạo\nCông ty dành ngân sách đào tạo **5.000.000 VNĐ/người/năm** cho các khóa học bên ngoài.",
+    "summary": "đào tạo nhân viên mới và ngân sách",
+    "hypothesis_questions": [
+      "nhân viên mới",
+      "đào tạo nội bộ",
+      "ngân sách đào tạo",
+      "khóa học bên ngoài"
+    ],
+    "auto_metadata": {
+      "source": "dao_tao_noi_bo.md",
+      "chunk_type": "child",
+      "parent_id": "dao_tao_noi_bo.md_parent_0",
+      "topic": "đào tạo nhân viên mới và ngân sách",
+      "entities": [
+        "nhân viên mới",
+        "đào tạo nội bộ",
+        "ngân sách đào tạo",
+        "khóa học bên ngoài"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nhân viên có thể đăng ký khóa học qua hệ thống Learning Portal và cần phê duyệt của trưởng phòng. ## Đánh giá hiệu quả\nSau mỗi khóa đào tạo, nhân viên cần hoàn thành bài đánh giá và khảo sát phản hồi._dao_tao_noi_bo.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn quy trình đào tạo nội bộ dành cho nhân viên.\n\nNhân viên có thể đăng ký khóa học qua hệ thống Learning Portal và cần phê duyệt của trưởng phòng. ## Đánh giá hiệu quả\nSau mỗi khóa đào tạo, nhân viên cần hoàn thành bài đánh giá và khảo sát phản hồi.",
+    "summary": "quy trình đào tạo nội bộ",
+    "hypothesis_questions": [
+      "nhân viên",
+      "trưởng phòng",
+      "Learning Portal"
+    ],
+    "auto_metadata": {
+      "source": "dao_tao_noi_bo.md",
+      "chunk_type": "child",
+      "parent_id": "dao_tao_noi_bo.md_parent_0",
+      "topic": "quy trình đào tạo nội bộ",
+      "entities": [
+        "nhân viên",
+        "trưởng phòng",
+        "Learning Portal"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Phòng Đào tạo tổng hợp kết quả hàng quý để cải thiện chương trình đào tạo._dao_tao_noi_bo.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy trình đánh giá và cải tiến chương trình đào tạo nội bộ.\n\nPhòng Đào tạo tổng hợp kết quả hàng quý để cải thiện chương trình đào tạo.",
+    "summary": "đánh giá đào tạo",
+    "hypothesis_questions": [
+      "Phòng Đào tạo"
+    ],
+    "auto_metadata": {
+      "source": "dao_tao_noi_bo.md",
+      "chunk_type": "child",
+      "parent_id": "dao_tao_noi_bo.md_parent_0",
+      "topic": "đánh giá đào tạo",
+      "entities": [
+        "Phòng Đào tạo"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách hoàn chi đào tạo\n> Phiên bản: 1.1 | Ngày hiệu lực: 01/07/2023 | Phòng ban: Nhân sự & Tài chính_hoan_chi_dao_tao.md_combined": {
+    "enriched_text": "Đây là phần tiêu đề và thông tin phiên bản của tài liệu chính sách hoàn chi đào tạo.\n\n# Chính sách hoàn chi đào tạo\n> Phiên bản: 1.1 | Ngày hiệu lực: 01/07/2023 | Phòng ban: Nhân sự & Tài chính",
+    "summary": "hoàn chi đào tạo",
+    "hypothesis_questions": [
+      "Nhân sự",
+      "Tài chính",
+      "chính sách",
+      "đào tạo"
+    ],
+    "auto_metadata": {
+      "source": "hoan_chi_dao_tao.md",
+      "chunk_type": "child",
+      "parent_id": "hoan_chi_dao_tao.md_parent_0",
+      "topic": "hoàn chi đào tạo",
+      "entities": [
+        "Nhân sự",
+        "Tài chính",
+        "chính sách",
+        "đào tạo"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Điều kiện được tài trợ\nCông ty chi trả chi phí đào tạo bên ngoài (chứng chỉ, khóa học dài hạn, hội thảo) cho nhân viên có **thâm niên từ 1 năm trở lên**. Chi phí được tài trợ tối đa **30.000.000 VNĐ/khóa** và cần phê duyệt của Giám đốc phòng ban._hoan_chi_dao_tao.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về chính sách hỗ trợ đào tạo của tài liệu hướng dẫn nội bộ.\n\n## Điều kiện được tài trợ\nCông ty chi trả chi phí đào tạo bên ngoài (chứng chỉ, khóa học dài hạn, hội thảo) cho nhân viên có **thâm niên từ 1 năm trở lên**. Chi phí được tài trợ tối đa **30.000.000 VNĐ/khóa** và cần phê duyệt của Giám đốc phòng ban.",
+    "summary": "chính sách đào tạo",
+    "hypothesis_questions": [
+      "công ty",
+      "nhân viên",
+      "Giám đốc phòng ban"
+    ],
+    "auto_metadata": {
+      "source": "hoan_chi_dao_tao.md",
+      "chunk_type": "child",
+      "parent_id": "hoan_chi_dao_tao.md_parent_0",
+      "topic": "chính sách đào tạo",
+      "entities": [
+        "công ty",
+        "nhân viên",
+        "Giám đốc phòng ban"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Cam kết hoàn chi\nNhân viên được tài trợ đào tạo phải **cam kết làm việc tại công ty ít nhất 1 năm** sau khi hoàn thành khóa học. Nếu nghỉ việc trước thời hạn cam kết, nhân viên phải hoàn trả **100% chi phí** đào tạo đã được tài trợ. ## Quy trình\n1._hoan_chi_dao_tao.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả chính sách hoàn chi đào tạo của công ty.\n\n## Cam kết hoàn chi\nNhân viên được tài trợ đào tạo phải **cam kết làm việc tại công ty ít nhất 1 năm** sau khi hoàn thành khóa học. Nếu nghỉ việc trước thời hạn cam kết, nhân viên phải hoàn trả **100% chi phí** đào tạo đã được tài trợ. ## Quy trình\n1.",
+    "summary": "chính sách hoàn chi đào tạo",
+    "hypothesis_questions": [
+      "nhân viên",
+      "công ty",
+      "khóa học",
+      "chi phí đào tạo"
+    ],
+    "auto_metadata": {
+      "source": "hoan_chi_dao_tao.md",
+      "chunk_type": "child",
+      "parent_id": "hoan_chi_dao_tao.md_parent_0",
+      "topic": "chính sách hoàn chi đào tạo",
+      "entities": [
+        "nhân viên",
+        "công ty",
+        "khóa học",
+        "chi phí đào tạo"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nộp đơn đề xuất đào tạo kèm chương trình chi tiết\n2. Trưởng phòng đánh giá mức độ liên quan đến công việc\n3. Phòng Nhân sự xem xét ngân sách\n4. Ký cam kết hoàn chi trước khi đăng ký khóa học_hoan_chi_dao_tao.md_combined": {
+    "enriched_text": "Đoạn văn mô tả các bước trong quy trình đề xuất và phê duyệt chi phí đào tạo nội bộ tại công ty.\n\nNộp đơn đề xuất đào tạo kèm chương trình chi tiết\n2. Trưởng phòng đánh giá mức độ liên quan đến công việc\n3. Phòng Nhân sự xem xét ngân sách\n4. Ký cam kết hoàn chi trước khi đăng ký khóa học",
+    "summary": "quy trình đào tạo và hoàn chi",
+    "hypothesis_questions": [
+      "Trưởng phòng",
+      "Phòng Nhân sự",
+      "cam kết hoàn chi"
+    ],
+    "auto_metadata": {
+      "source": "hoan_chi_dao_tao.md",
+      "chunk_type": "child",
+      "parent_id": "hoan_chi_dao_tao.md_parent_0",
+      "topic": "quy trình đào tạo và hoàn chi",
+      "entities": [
+        "Trưởng phòng",
+        "Phòng Nhân sự",
+        "cam kết hoàn chi"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Quy chế chi trả lương\n> Phiên bản: 1.1 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Tài chính & Nhân sự ## Ngày chi trả\nLương tháng được chi trả vào **ngày mùng 5** hàng tháng._ky_luong.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần đầu của tài liệu 'ky_luong.md', giới thiệu về quy định chi trả lương.\n\n# Quy chế chi trả lương\n> Phiên bản: 1.1 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Tài chính & Nhân sự ## Ngày chi trả\nLương tháng được chi trả vào **ngày mùng 5** hàng tháng.",
+    "summary": "chi trả lương",
+    "hypothesis_questions": [
+      "Tài chính & Nhân sự",
+      "ngày mùng 5",
+      "01/01/2024"
+    ],
+    "auto_metadata": {
+      "source": "ky_luong.md",
+      "chunk_type": "child",
+      "parent_id": "ky_luong.md_parent_0",
+      "topic": "chi trả lương",
+      "entities": [
+        "Tài chính & Nhân sự",
+        "ngày mùng 5",
+        "01/01/2024"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nếu ngày 5 rơi vào cuối tuần hoặc ngày lễ, lương được chi trả vào **ngày làm việc liền trước đó**. Lương được chuyển khoản vào tài khoản ngân hàng đã đăng ký._ky_luong.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn về thời gian và hình thức chi trả lương.\n\nNếu ngày 5 rơi vào cuối tuần hoặc ngày lễ, lương được chi trả vào **ngày làm việc liền trước đó**. Lương được chuyển khoản vào tài khoản ngân hàng đã đăng ký.",
+    "summary": "chính sách chi trả lương",
+    "hypothesis_questions": [
+      "ngày 5",
+      "cuối tuần",
+      "ngày lễ",
+      "chuyển khoản",
+      "tài khoản ngân hàng"
+    ],
+    "auto_metadata": {
+      "source": "ky_luong.md",
+      "chunk_type": "child",
+      "parent_id": "ky_luong.md_parent_0",
+      "topic": "chính sách chi trả lương",
+      "entities": [
+        "ngày 5",
+        "cuối tuần",
+        "ngày lễ",
+        "chuyển khoản",
+        "tài khoản ngân hàng"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Lương tháng 13\nNhân viên chính thức được hưởng **lương tháng 13**, chi trả vào tháng 1 hàng năm (trước Tết Nguyên đán). Mức lương tháng 13 bằng 1 tháng lương cơ bản, tính pro-rata cho nhân viên chưa đủ 12 tháng._ky_luong.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả chế độ lương thưởng của tài liệu về chính sách lương thưởng.\n\n## Lương tháng 13\nNhân viên chính thức được hưởng **lương tháng 13**, chi trả vào tháng 1 hàng năm (trước Tết Nguyên đán). Mức lương tháng 13 bằng 1 tháng lương cơ bản, tính pro-rata cho nhân viên chưa đủ 12 tháng.",
+    "summary": "chế độ lương thưởng",
+    "hypothesis_questions": [
+      "nhân viên chính thức",
+      "lương tháng 13",
+      "tháng 1",
+      "Tết Nguyên đán",
+      "lương cơ bản",
+      "pro-rata"
+    ],
+    "auto_metadata": {
+      "source": "ky_luong.md",
+      "chunk_type": "child",
+      "parent_id": "ky_luong.md_parent_0",
+      "topic": "chế độ lương thưởng",
+      "entities": [
+        "nhân viên chính thức",
+        "lương tháng 13",
+        "tháng 1",
+        "Tết Nguyên đán",
+        "lương cơ bản",
+        "pro-rata"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Phiếu lương\nPhiếu lương điện tử được gửi qua email công ty vào ngày chi trả. Thắc mắc về lương liên hệ phòng Tài chính trong vòng 5 ngày làm việc. Thông tin lương là dữ liệu **Bí mật**, cấm chia sẻ với đồng nghiệp._ky_luong.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn về chế độ nhận phiếu lương và quy định bảo mật thông tin lương.\n\n## Phiếu lương\nPhiếu lương điện tử được gửi qua email công ty vào ngày chi trả. Thắc mắc về lương liên hệ phòng Tài chính trong vòng 5 ngày làm việc. Thông tin lương là dữ liệu **Bí mật**, cấm chia sẻ với đồng nghiệp.",
+    "summary": "quy định nhận phiếu lương và bảo mật",
+    "hypothesis_questions": [
+      "phiếu lương",
+      "phòng Tài chính",
+      "email công ty"
+    ],
+    "auto_metadata": {
+      "source": "ky_luong.md",
+      "chunk_type": "child",
+      "parent_id": "ky_luong.md_parent_0",
+      "topic": "quy định nhận phiếu lương và bảo mật",
+      "entities": [
+        "phiếu lương",
+        "phòng Tài chính",
+        "email công ty"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách làm việc từ xa (WFH)\n> Phiên bản: 2.0 | Ngày hiệu lực: 01/07/2024 | Phòng ban: Nhân sự ## Quy định chung\nNhân viên chính thức được phép làm việc từ xa tối đa **2 ngày/tuần**._lam_viec_tu_xa.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần đầu tài liệu 'lam_viec_tu_xa.md', giới thiệu tổng quan về chính sách làm việc từ xa.\n\n# Chính sách làm việc từ xa (WFH)\n> Phiên bản: 2.0 | Ngày hiệu lực: 01/07/2024 | Phòng ban: Nhân sự ## Quy định chung\nNhân viên chính thức được phép làm việc từ xa tối đa **2 ngày/tuần**.",
+    "summary": "Làm việc từ xa",
+    "hypothesis_questions": [
+      "Nhân viên chính thức",
+      "Phòng Nhân sự",
+      "WFH",
+      "Chính sách"
+    ],
+    "auto_metadata": {
+      "source": "lam_viec_tu_xa.md",
+      "chunk_type": "child",
+      "parent_id": "lam_viec_tu_xa.md_parent_0",
+      "topic": "Làm việc từ xa",
+      "entities": [
+        "Nhân viên chính thức",
+        "Phòng Nhân sự",
+        "WFH",
+        "Chính sách"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Lịch WFH phải được đăng ký và phê duyệt bởi quản lý trực tiếp vào **thứ Hai** đầu tuần._lam_viec_tu_xa.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về quy trình đăng ký làm việc từ xa của tài liệu hướng dẫn làm việc từ xa.\n\nLịch WFH phải được đăng ký và phê duyệt bởi quản lý trực tiếp vào **thứ Hai** đầu tuần.",
+    "summary": "quy trình đăng ký WFH",
+    "hypothesis_questions": [
+      "WFH",
+      "quản lý trực tiếp",
+      "thứ Hai"
+    ],
+    "auto_metadata": {
+      "source": "lam_viec_tu_xa.md",
+      "chunk_type": "child",
+      "parent_id": "lam_viec_tu_xa.md_parent_0",
+      "topic": "quy trình đăng ký WFH",
+      "entities": [
+        "WFH",
+        "quản lý trực tiếp",
+        "thứ Hai"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Yêu cầu kỹ thuật\n- Kết nối **VPN** bắt buộc khi làm việc từ xa\n- Đảm bảo đường truyền internet ổn định (tối thiểu 20Mbps)\n- Sử dụng thiết bị công ty hoặc thiết bị cá nhân đã cài MDM\n- Tham gia đầy đủ các cuộc họp online theo lịch_lam_viec_tu_xa.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần Yêu cầu kỹ thuật của tài liệu hướng dẫn làm việc từ xa.\n\n## Yêu cầu kỹ thuật\n- Kết nối **VPN** bắt buộc khi làm việc từ xa\n- Đảm bảo đường truyền internet ổn định (tối thiểu 20Mbps)\n- Sử dụng thiết bị công ty hoặc thiết bị cá nhân đã cài MDM\n- Tham gia đầy đủ các cuộc họp online theo lịch",
+    "summary": "yêu cầu kỹ thuật làm việc từ xa",
+    "hypothesis_questions": [
+      "VPN",
+      "internet",
+      "MDM",
+      "thiết bị công ty",
+      "cuộc họp online"
+    ],
+    "auto_metadata": {
+      "source": "lam_viec_tu_xa.md",
+      "chunk_type": "child",
+      "parent_id": "lam_viec_tu_xa.md_parent_0",
+      "topic": "yêu cầu kỹ thuật làm việc từ xa",
+      "entities": [
+        "VPN",
+        "internet",
+        "MDM",
+        "thiết bị công ty",
+        "cuộc họp online"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Hạn chế\nMột số vị trí không được áp dụng WFH: lễ tân, nhân viên kho, bảo vệ, nhân viên vận hành hạ tầng IT. Trong các tuần có sự kiện toàn công ty (All-hands, Team building), WFH không được áp dụng._lam_viec_tu_xa.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần Hạn chế của tài liệu về chính sách làm việc từ xa.\n\n## Hạn chế\nMột số vị trí không được áp dụng WFH: lễ tân, nhân viên kho, bảo vệ, nhân viên vận hành hạ tầng IT. Trong các tuần có sự kiện toàn công ty (All-hands, Team building), WFH không được áp dụng.",
+    "summary": "chính sách làm việc từ xa",
+    "hypothesis_questions": [
+      "lễ tân",
+      "nhân viên kho",
+      "bảo vệ",
+      "nhân viên vận hành hạ tầng IT",
+      "All-hands",
+      "Team building"
+    ],
+    "auto_metadata": {
+      "source": "lam_viec_tu_xa.md",
+      "chunk_type": "child",
+      "parent_id": "lam_viec_tu_xa.md_parent_0",
+      "topic": "chính sách làm việc từ xa",
+      "entities": [
+        "lễ tân",
+        "nhân viên kho",
+        "bảo vệ",
+        "nhân viên vận hành hạ tầng IT",
+        "All-hands",
+        "Team building"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Đánh giá\nQuyền WFH có thể bị thu hồi nếu nhân viên không đáp ứng KPI hoặc vi phạm quy định WFH quá 2 lần trong 1 quý._lam_viec_tu_xa.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần Đánh giá của tài liệu hướng dẫn làm việc từ xa.\n\n## Đánh giá\nQuyền WFH có thể bị thu hồi nếu nhân viên không đáp ứng KPI hoặc vi phạm quy định WFH quá 2 lần trong 1 quý.",
+    "summary": "đánh giá làm việc từ xa",
+    "hypothesis_questions": [
+      "WFH",
+      "KPI",
+      "nhân viên",
+      "quý"
+    ],
+    "auto_metadata": {
+      "source": "lam_viec_tu_xa.md",
+      "chunk_type": "child",
+      "parent_id": "lam_viec_tu_xa.md_parent_0",
+      "topic": "đánh giá làm việc từ xa",
+      "entities": [
+        "WFH",
+        "KPI",
+        "nhân viên",
+        "quý"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách mật khẩu (Phiên bản cũ)\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/01/2022 | Phòng ban: CNTT | Trạng thái: ĐÃ THAY THẾ bởi v2.0 ## Yêu cầu mật khẩu\nMật khẩu phải có tối thiểu **8 ký tự**, bao gồm ít nhất 1 chữ hoa, 1 chữ thường và 1 số._mat_khau_v1.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong tài liệu về chính sách mật khẩu phiên bản cũ, mô tả các yêu cầu bắt buộc khi đặt mật khẩu.\n\n# Chính sách mật khẩu (Phiên bản cũ)\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/01/2022 | Phòng ban: CNTT | Trạng thái: ĐÃ THAY THẾ bởi v2.0 ## Yêu cầu mật khẩu\nMật khẩu phải có tối thiểu **8 ký tự**, bao gồm ít nhất 1 chữ hoa, 1 chữ thường và 1 số.",
+    "summary": "chính sách mật khẩu",
+    "hypothesis_questions": [
+      "CNTT",
+      "mật khẩu"
+    ],
+    "auto_metadata": {
+      "source": "mat_khau_v1.md",
+      "chunk_type": "child",
+      "parent_id": "mat_khau_v1.md_parent_0",
+      "topic": "chính sách mật khẩu",
+      "entities": [
+        "CNTT",
+        "mật khẩu"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Không được sử dụng tên đăng nhập hoặc các thông tin cá nhân dễ đoán làm mật khẩu. ## Chu kỳ thay đổi\nMật khẩu phải được thay đổi **mỗi 90 ngày**. Hệ thống sẽ tự động nhắc nhở trước 7 ngày. Mật khẩu mới không được trùng với 3 mật khẩu gần nhất._mat_khau_v1.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về mật khẩu của tài liệu hướng dẫn bảo mật.\n\nKhông được sử dụng tên đăng nhập hoặc các thông tin cá nhân dễ đoán làm mật khẩu. ## Chu kỳ thay đổi\nMật khẩu phải được thay đổi **mỗi 90 ngày**. Hệ thống sẽ tự động nhắc nhở trước 7 ngày. Mật khẩu mới không được trùng với 3 mật khẩu gần nhất.",
+    "summary": "bảo mật mật khẩu",
+    "hypothesis_questions": [
+      "mật khẩu",
+      "tên đăng nhập",
+      "hệ thống",
+      "thay đổi mật khẩu"
+    ],
+    "auto_metadata": {
+      "source": "mat_khau_v1.md",
+      "chunk_type": "child",
+      "parent_id": "mat_khau_v1.md_parent_0",
+      "topic": "bảo mật mật khẩu",
+      "entities": [
+        "mật khẩu",
+        "tên đăng nhập",
+        "hệ thống",
+        "thay đổi mật khẩu"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Lưu ý\nChính sách này đã được thay thế bởi Chính sách mật khẩu v2.0 từ ngày 01/07/2024. Vui lòng tham khảo phiên bản mới để biết quy định hiện hành._mat_khau_v1.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần thông báo cuối cùng trong tài liệu mat_khau_v1.md.\n\n## Lưu ý\nChính sách này đã được thay thế bởi Chính sách mật khẩu v2.0 từ ngày 01/07/2024. Vui lòng tham khảo phiên bản mới để biết quy định hiện hành.",
+    "summary": "chính sách mật khẩu",
+    "hypothesis_questions": [
+      "Chính sách mật khẩu v2.0",
+      "01/07/2024"
+    ],
+    "auto_metadata": {
+      "source": "mat_khau_v1.md",
+      "chunk_type": "child",
+      "parent_id": "mat_khau_v1.md_parent_0",
+      "topic": "chính sách mật khẩu",
+      "entities": [
+        "Chính sách mật khẩu v2.0",
+        "01/07/2024"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách mật khẩu (Phiên bản hiện hành)\n> Phiên bản: 2.0 | Ngày hiệu lực: 01/07/2024 | Phòng ban: CNTT ## Yêu cầu mật khẩu\nMật khẩu phải có tối thiểu **12 ký tự**, bao gồm ít nhất 1 chữ hoa, 1 chữ thường, 1 số và 1 ký tự đặc biệt (!@#$%^&*)._mat_khau_v2.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần đầu của tài liệu 'mat_khau_v2.md', trình bày các yêu cầu cơ bản về mật khẩu.\n\n# Chính sách mật khẩu (Phiên bản hiện hành)\n> Phiên bản: 2.0 | Ngày hiệu lực: 01/07/2024 | Phòng ban: CNTT ## Yêu cầu mật khẩu\nMật khẩu phải có tối thiểu **12 ký tự**, bao gồm ít nhất 1 chữ hoa, 1 chữ thường, 1 số và 1 ký tự đặc biệt (!@#$%^&*).",
+    "summary": "chính sách mật khẩu",
+    "hypothesis_questions": [
+      "CNTT",
+      "mật khẩu",
+      "ký tự đặc biệt"
+    ],
+    "auto_metadata": {
+      "source": "mat_khau_v2.md",
+      "chunk_type": "child",
+      "parent_id": "mat_khau_v2.md_parent_0",
+      "topic": "chính sách mật khẩu",
+      "entities": [
+        "CNTT",
+        "mật khẩu",
+        "ký tự đặc biệt"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Khuyến khích sử dụng passphrase dài hơn 16 ký tự. ## Xác thực đa yếu tố (MFA)\nTất cả nhân viên **bắt buộc** kích hoạt MFA cho tài khoản email, VPN và các hệ thống nội bộ._mat_khau_v2.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn về quản lý mật khẩu và bảo mật tài khoản trong tài liệu mat_khau_v2.md.\n\nKhuyến khích sử dụng passphrase dài hơn 16 ký tự. ## Xác thực đa yếu tố (MFA)\nTất cả nhân viên **bắt buộc** kích hoạt MFA cho tài khoản email, VPN và các hệ thống nội bộ.",
+    "summary": "bảo mật thông tin",
+    "hypothesis_questions": [
+      "passphrase",
+      "MFA",
+      "email",
+      "VPN",
+      "hệ thống nội bộ"
+    ],
+    "auto_metadata": {
+      "source": "mat_khau_v2.md",
+      "chunk_type": "child",
+      "parent_id": "mat_khau_v2.md_parent_0",
+      "topic": "bảo mật thông tin",
+      "entities": [
+        "passphrase",
+        "MFA",
+        "email",
+        "VPN",
+        "hệ thống nội bộ"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Phương thức MFA được chấp nhận: ứng dụng Authenticator (ưu tiên), SMS OTP, hoặc YubiKey. ## Chu kỳ thay đổi\nMật khẩu phải được thay đổi **mỗi 120 ngày**. Hệ thống tự động nhắc nhở trước 14 ngày. Mật khẩu mới không được trùng với 5 mật khẩu gần nhất._mat_khau_v2.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về bảo mật tài khoản và chu kỳ thay đổi mật khẩu của tài liệu hướng dẫn bảo mật.\n\nPhương thức MFA được chấp nhận: ứng dụng Authenticator (ưu tiên), SMS OTP, hoặc YubiKey. ## Chu kỳ thay đổi\nMật khẩu phải được thay đổi **mỗi 120 ngày**. Hệ thống tự động nhắc nhở trước 14 ngày. Mật khẩu mới không được trùng với 5 mật khẩu gần nhất.",
+    "summary": "bảo mật tài khoản và xác thực",
+    "hypothesis_questions": [
+      "MFA",
+      "Authenticator",
+      "SMS OTP",
+      "YubiKey",
+      "mật khẩu",
+      "chu kỳ thay đổi"
+    ],
+    "auto_metadata": {
+      "source": "mat_khau_v2.md",
+      "chunk_type": "child",
+      "parent_id": "mat_khau_v2.md_parent_0",
+      "topic": "bảo mật tài khoản và xác thực",
+      "entities": [
+        "MFA",
+        "Authenticator",
+        "SMS OTP",
+        "YubiKey",
+        "mật khẩu",
+        "chu kỳ thay đổi"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Tài khoản bị khóa sau 5 lần nhập sai liên tiếp. ## Chính sách thay thế\nVăn bản này thay thế Chính sách mật khẩu v1.0 ban hành ngày 01/01/2022._mat_khau_v2.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả chính sách bảo mật tài khoản và thông tin thay thế văn bản cũ.\n\nTài khoản bị khóa sau 5 lần nhập sai liên tiếp. ## Chính sách thay thế\nVăn bản này thay thế Chính sách mật khẩu v1.0 ban hành ngày 01/01/2022.",
+    "summary": "chính sách mật khẩu",
+    "hypothesis_questions": [
+      "tài khoản",
+      "khóa",
+      "nhập sai",
+      "chính sách thay thế",
+      "mật khẩu v1.0"
+    ],
+    "auto_metadata": {
+      "source": "mat_khau_v2.md",
+      "chunk_type": "child",
+      "parent_id": "mat_khau_v2.md_parent_0",
+      "topic": "chính sách mật khẩu",
+      "entities": [
+        "tài khoản",
+        "khóa",
+        "nhập sai",
+        "chính sách thay thế",
+        "mật khẩu v1.0"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chương trình Mentor & Buddy\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/06/2024 | Phòng ban: Nhân sự ## Phân biệt Mentor và Buddy\n- **Mentor**: hỗ trợ **chuyên môn kỹ thuật**, hướng dẫn phát triển nghề nghiệp, chia sẻ kiến thức chuyên sâu._mentor_buddy.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần giới thiệu và phân biệt vai trò trong tài liệu về chương trình Mentor & Buddy.\n\n# Chương trình Mentor & Buddy\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/06/2024 | Phòng ban: Nhân sự ## Phân biệt Mentor và Buddy\n- **Mentor**: hỗ trợ **chuyên môn kỹ thuật**, hướng dẫn phát triển nghề nghiệp, chia sẻ kiến thức chuyên sâu.",
+    "summary": "hỗ trợ nhân viên mới",
+    "hypothesis_questions": [
+      "Mentor",
+      "Buddy",
+      "Nhân sự"
+    ],
+    "auto_metadata": {
+      "source": "mentor_buddy.md",
+      "chunk_type": "child",
+      "parent_id": "mentor_buddy.md_parent_0",
+      "topic": "hỗ trợ nhân viên mới",
+      "entities": [
+        "Mentor",
+        "Buddy",
+        "Nhân sự"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Mentor phải là nhân viên cấp Senior trở lên, khác phòng ban hoặc cùng phòng ban nhưng không phải quản lý trực tiếp. - **Buddy**: hỗ trợ **văn hóa và hòa nhập**, giúp nhân viên mới làm quen môi trường, giới thiệu đồng nghiệp, hướng dẫn quy trình hàng ngày._mentor_buddy.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả vai trò Mentor và Buddy trong tài liệu hướng dẫn onboarding nhân sự.\n\nMentor phải là nhân viên cấp Senior trở lên, khác phòng ban hoặc cùng phòng ban nhưng không phải quản lý trực tiếp. - **Buddy**: hỗ trợ **văn hóa và hòa nhập**, giúp nhân viên mới làm quen môi trường, giới thiệu đồng nghiệp, hướng dẫn quy trình hàng ngày.",
+    "summary": "onboarding",
+    "hypothesis_questions": [
+      "Mentor",
+      "Buddy",
+      "Senior",
+      "nhân viên mới",
+      "phòng ban"
+    ],
+    "auto_metadata": {
+      "source": "mentor_buddy.md",
+      "chunk_type": "child",
+      "parent_id": "mentor_buddy.md_parent_0",
+      "topic": "onboarding",
+      "entities": [
+        "Mentor",
+        "Buddy",
+        "Senior",
+        "nhân viên mới",
+        "phòng ban"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Buddy là nhân viên cùng phòng ban, thâm niên từ 6 tháng. ## Quy tắc quan trọng\nMentor và Buddy phải là **hai người khác nhau** để đảm bảo nhân viên mới có nhiều nguồn hỗ trợ đa dạng. Quản lý trực tiếp không được làm Mentor hoặc Buddy._mentor_buddy.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả quy tắc phân công Buddy và Mentor trong tài liệu hướng dẫn hỗ trợ nhân viên mới.\n\nBuddy là nhân viên cùng phòng ban, thâm niên từ 6 tháng. ## Quy tắc quan trọng\nMentor và Buddy phải là **hai người khác nhau** để đảm bảo nhân viên mới có nhiều nguồn hỗ trợ đa dạng. Quản lý trực tiếp không được làm Mentor hoặc Buddy.",
+    "summary": "hỗ trợ nhân viên mới",
+    "hypothesis_questions": [
+      "Buddy",
+      "Mentor",
+      "quản lý trực tiếp"
+    ],
+    "auto_metadata": {
+      "source": "mentor_buddy.md",
+      "chunk_type": "child",
+      "parent_id": "mentor_buddy.md_parent_0",
+      "topic": "hỗ trợ nhân viên mới",
+      "entities": [
+        "Buddy",
+        "Mentor",
+        "quản lý trực tiếp"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Thời gian chương trình\nBuddy hỗ trợ trong 3 tháng đầu. Mentor đồng hành trong 6 tháng đầu. Sau đó, nhân viên có thể tự chọn mentor dài hạn thông qua chương trình Mentor tự nguyện._mentor_buddy.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả thời gian hỗ trợ của chương trình mentor và buddy dành cho nhân viên mới.\n\n## Thời gian chương trình\nBuddy hỗ trợ trong 3 tháng đầu. Mentor đồng hành trong 6 tháng đầu. Sau đó, nhân viên có thể tự chọn mentor dài hạn thông qua chương trình Mentor tự nguyện.",
+    "summary": "chương trình hỗ trợ nhân viên mới",
+    "hypothesis_questions": [
+      "buddy",
+      "mentor",
+      "nhân viên mới",
+      "chương trình mentor tự nguyện"
+    ],
+    "auto_metadata": {
+      "source": "mentor_buddy.md",
+      "chunk_type": "child",
+      "parent_id": "mentor_buddy.md_parent_0",
+      "topic": "chương trình hỗ trợ nhân viên mới",
+      "entities": [
+        "buddy",
+        "mentor",
+        "nhân viên mới",
+        "chương trình mentor tự nguyện"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Quy trình mua sắm\n> Phiên bản: 2.2 | Ngày hiệu lực: 01/04/2024 | Phòng ban: Hành chính & Tài chính_mua_sam.md_combined": {
+    "enriched_text": "Đây là phần tiêu đề và thông tin phiên bản nằm ở đầu tài liệu 'mua_sam.md'.\n\n# Quy trình mua sắm\n> Phiên bản: 2.2 | Ngày hiệu lực: 01/04/2024 | Phòng ban: Hành chính & Tài chính",
+    "summary": "quy trình mua sắm",
+    "hypothesis_questions": [
+      "Hành chính & Tài chính",
+      "01/04/2024",
+      "phiên bản 2.2"
+    ],
+    "auto_metadata": {
+      "source": "mua_sam.md",
+      "chunk_type": "child",
+      "parent_id": "mua_sam.md_parent_0",
+      "topic": "quy trình mua sắm",
+      "entities": [
+        "Hành chính & Tài chính",
+        "01/04/2024",
+        "phiên bản 2.2"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Thẩm quyền phê duyệt\n| Giá trị đơn hàng | Người phê duyệt |\n|-------------------|-----------------|\n| Dưới **5.000.000 VNĐ** | Trưởng phòng (Manager) |\n| Từ **5.000.000 - 50.000.000 VNĐ** | Giám đốc phòng ban (Director) |\n| Trên **50.000.000 VNĐ** | Tổng Giám đốc (CEO) |_mua_sam.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về thẩm quyền phê duyệt trong tài liệu hướng dẫn mua sắm.\n\n## Thẩm quyền phê duyệt\n| Giá trị đơn hàng | Người phê duyệt |\n|-------------------|-----------------|\n| Dưới **5.000.000 VNĐ** | Trưởng phòng (Manager) |\n| Từ **5.000.000 - 50.000.000 VNĐ** | Giám đốc phòng ban (Director) |\n| Trên **50.000.000 VNĐ** | Tổng Giám đốc (CEO) |",
+    "summary": "thẩm quyền phê duyệt mua sắm",
+    "hypothesis_questions": [
+      "Trưởng phòng",
+      "Giám đốc phòng ban",
+      "Tổng Giám đốc",
+      "5.000.000 VNĐ",
+      "50.000.000 VNĐ"
+    ],
+    "auto_metadata": {
+      "source": "mua_sam.md",
+      "chunk_type": "child",
+      "parent_id": "mua_sam.md_parent_0",
+      "topic": "thẩm quyền phê duyệt mua sắm",
+      "entities": [
+        "Trưởng phòng",
+        "Giám đốc phòng ban",
+        "Tổng Giám đốc",
+        "5.000.000 VNĐ",
+        "50.000.000 VNĐ"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Quy trình đề xuất\n1. Tạo phiếu đề xuất mua sắm trên hệ thống Procurement Portal\n2. Đính kèm ít nhất 3 báo giá cho đơn hàng trên 10.000.000 VNĐ\n3. Chờ phê duyệt theo thẩm quyền tương ứng\n4. Phòng Mua sắm đặt hàng và theo dõi giao nhận_mua_sam.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả quy trình đề xuất mua sắm của tài liệu hướng dẫn nội bộ về mua sắm.\n\n## Quy trình đề xuất\n1. Tạo phiếu đề xuất mua sắm trên hệ thống Procurement Portal\n2. Đính kèm ít nhất 3 báo giá cho đơn hàng trên 10.000.000 VNĐ\n3. Chờ phê duyệt theo thẩm quyền tương ứng\n4. Phòng Mua sắm đặt hàng và theo dõi giao nhận",
+    "summary": "quy trình mua sắm",
+    "hypothesis_questions": [
+      "Procurement Portal",
+      "phòng Mua sắm"
+    ],
+    "auto_metadata": {
+      "source": "mua_sam.md",
+      "chunk_type": "child",
+      "parent_id": "mua_sam.md_parent_0",
+      "topic": "quy trình mua sắm",
+      "entities": [
+        "Procurement Portal",
+        "phòng Mua sắm"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Lưu ý đặc biệt\nMua sắm thiết bị CNTT (laptop, server, phần mềm) cần có xác nhận của phòng CNTT về cấu hình kỹ thuật trước khi đề xuất. Đơn hàng khẩn cấp có thể bỏ qua yêu cầu 3 báo giá nhưng phải có giải trình bằng văn bản._mua_sam.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần Lưu ý đặc biệt của tài liệu về quy trình mua sắm.\n\n## Lưu ý đặc biệt\nMua sắm thiết bị CNTT (laptop, server, phần mềm) cần có xác nhận của phòng CNTT về cấu hình kỹ thuật trước khi đề xuất. Đơn hàng khẩn cấp có thể bỏ qua yêu cầu 3 báo giá nhưng phải có giải trình bằng văn bản.",
+    "summary": "quy trình mua sắm thiết bị CNTT",
+    "hypothesis_questions": [
+      "phòng CNTT",
+      "laptop",
+      "server",
+      "phần mềm"
+    ],
+    "auto_metadata": {
+      "source": "mua_sam.md",
+      "chunk_type": "child",
+      "parent_id": "mua_sam.md_parent_0",
+      "topic": "quy trình mua sắm thiết bị CNTT",
+      "entities": [
+        "phòng CNTT",
+        "laptop",
+        "server",
+        "phần mềm"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách nghỉ ốm\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự ## Quy định chung\nNhân viên nghỉ ốm phải nộp giấy xác nhận y tế (giấy khám bệnh hoặc giấy ra viện) trong vòng **3 ngày làm việc** kể từ ngày quay lại làm việc._nghi_om.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần đầu tài liệu 'nghi_om.md', giới thiệu quy định chung về chính sách nghỉ ốm.\n\n# Chính sách nghỉ ốm\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự ## Quy định chung\nNhân viên nghỉ ốm phải nộp giấy xác nhận y tế (giấy khám bệnh hoặc giấy ra viện) trong vòng **3 ngày làm việc** kể từ ngày quay lại làm việc.",
+    "summary": "chính sách nghỉ ốm",
+    "hypothesis_questions": [
+      "Nhân sự",
+      "giấy xác nhận y tế",
+      "nhân viên"
+    ],
+    "auto_metadata": {
+      "source": "nghi_om.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_om.md_parent_0",
+      "topic": "chính sách nghỉ ốm",
+      "entities": [
+        "Nhân sự",
+        "giấy xác nhận y tế",
+        "nhân viên"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nếu không có giấy tờ y tế hợp lệ, ngày nghỉ sẽ bị trừ vào phép năm. ## Chế độ bảo hiểm\nNhân viên được hưởng chế độ nghỉ ốm tối đa **30 ngày/năm** theo bảo hiểm xã hội. Trong thời gian nghỉ ốm có bảo hiểm, nhân viên được hưởng 75% mức lương đóng bảo hiểm._nghi_om.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn về chính sách nghỉ ốm và chế độ bảo hiểm trong tài liệu quy định nội bộ công ty.\n\nNếu không có giấy tờ y tế hợp lệ, ngày nghỉ sẽ bị trừ vào phép năm. ## Chế độ bảo hiểm\nNhân viên được hưởng chế độ nghỉ ốm tối đa **30 ngày/năm** theo bảo hiểm xã hội. Trong thời gian nghỉ ốm có bảo hiểm, nhân viên được hưởng 75% mức lương đóng bảo hiểm.",
+    "summary": "chính sách nghỉ ốm và bảo hiểm xã hội",
+    "hypothesis_questions": [
+      "giấy tờ y tế",
+      "phép năm",
+      "bảo hiểm xã hội",
+      "30 ngày/năm",
+      "75% lương"
+    ],
+    "auto_metadata": {
+      "source": "nghi_om.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_om.md_parent_0",
+      "topic": "chính sách nghỉ ốm và bảo hiểm xã hội",
+      "entities": [
+        "giấy tờ y tế",
+        "phép năm",
+        "bảo hiểm xã hội",
+        "30 ngày/năm",
+        "75% lương"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Công ty bổ sung thêm 25% để đảm bảo nhân viên nhận đủ 100% lương cơ bản. ## Nghỉ ốm dài hạn\nTrường hợp nghỉ ốm trên 30 ngày/năm, nhân viên cần liên hệ phòng Nhân sự để được hướng dẫn chế độ bảo hiểm dài hạn._nghi_om.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong tài liệu quy định về chính sách nghỉ ốm của công ty.\n\nCông ty bổ sung thêm 25% để đảm bảo nhân viên nhận đủ 100% lương cơ bản. ## Nghỉ ốm dài hạn\nTrường hợp nghỉ ốm trên 30 ngày/năm, nhân viên cần liên hệ phòng Nhân sự để được hướng dẫn chế độ bảo hiểm dài hạn.",
+    "summary": "chính sách nghỉ ốm và hỗ trợ lương",
+    "hypothesis_questions": [
+      "công ty",
+      "nhân viên",
+      "phòng Nhân sự",
+      "lương cơ bản",
+      "bảo hiểm dài hạn"
+    ],
+    "auto_metadata": {
+      "source": "nghi_om.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_om.md_parent_0",
+      "topic": "chính sách nghỉ ốm và hỗ trợ lương",
+      "entities": [
+        "công ty",
+        "nhân viên",
+        "phòng Nhân sự",
+        "lương cơ bản",
+        "bảo hiểm dài hạn"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Công ty có quyền yêu cầu khám sức khỏe tổng quát trước khi nhân viên quay lại làm việc._nghi_om.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần chính sách về trở lại làm việc sau nghỉ phép hoặc vắng mặt dài hạn.\n\nCông ty có quyền yêu cầu khám sức khỏe tổng quát trước khi nhân viên quay lại làm việc.",
+    "summary": "chính sách trở lại làm việc",
+    "hypothesis_questions": [
+      "công ty",
+      "nhân viên",
+      "khám sức khỏe",
+      "làm việc"
+    ],
+    "auto_metadata": {
+      "source": "nghi_om.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_om.md_parent_0",
+      "topic": "chính sách trở lại làm việc",
+      "entities": [
+        "công ty",
+        "nhân viên",
+        "khám sức khỏe",
+        "làm việc"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách nghỉ phép đặc biệt\n> Phiên bản: 1.1 | Ngày hiệu lực: 01/03/2024 | Phòng ban: Nhân sự_nghi_phep_dac_biet.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần tiêu đề và thông tin mô tả đầu tài liệu 'nghi_phep_dac_biet.md'.\n\n# Chính sách nghỉ phép đặc biệt\n> Phiên bản: 1.1 | Ngày hiệu lực: 01/03/2024 | Phòng ban: Nhân sự",
+    "summary": "nghỉ phép đặc biệt",
+    "hypothesis_questions": [
+      "Nhân sự",
+      "chính sách",
+      "nghỉ phép"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_dac_biet.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_dac_biet.md_parent_0",
+      "topic": "nghỉ phép đặc biệt",
+      "entities": [
+        "Nhân sự",
+        "chính sách",
+        "nghỉ phép"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Các trường hợp được nghỉ phép đặc biệt\nNhân viên được nghỉ có lương trong các trường hợp sau đây mà không trừ vào phép năm:\n- **Kết hôn**: 3 ngày làm việc\n- **Tang lễ** (cha mẹ, vợ/chồng, con): 3 ngày làm việc\n- **Sinh con** (nam giới): 5 ngày làm việc liên tục\n- **Con kết hôn**: 1 ngày làm việc_nghi_phep_dac_biet.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về chế độ nghỉ phép đặc biệt của tài liệu hướng dẫn nội bộ về chính sách nhân sự.\n\n## Các trường hợp được nghỉ phép đặc biệt\nNhân viên được nghỉ có lương trong các trường hợp sau đây mà không trừ vào phép năm:\n- **Kết hôn**: 3 ngày làm việc\n- **Tang lễ** (cha mẹ, vợ/chồng, con): 3 ngày làm việc\n- **Sinh con** (nam giới): 5 ngày làm việc liên tục\n- **Con kết hôn**: 1 ngày làm việc",
+    "summary": "chính sách nghỉ phép",
+    "hypothesis_questions": [
+      "nhân viên",
+      "phép đặc biệt",
+      "kết hôn",
+      "tang lễ",
+      "sinh con",
+      "con kết hôn"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_dac_biet.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_dac_biet.md_parent_0",
+      "topic": "chính sách nghỉ phép",
+      "entities": [
+        "nhân viên",
+        "phép đặc biệt",
+        "kết hôn",
+        "tang lễ",
+        "sinh con",
+        "con kết hôn"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Hồ sơ cần thiết\nNhân viên cần cung cấp giấy tờ chứng minh trong vòng 5 ngày làm việc sau khi quay lại: giấy đăng ký kết hôn, giấy khai tử, giấy khai sinh. Trường hợp không cung cấp đầy đủ, số ngày nghỉ sẽ bị trừ vào phép năm._nghi_phep_dac_biet.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn về hồ sơ cần thiết khi xin nghỉ phép đặc biệt.\n\n## Hồ sơ cần thiết\nNhân viên cần cung cấp giấy tờ chứng minh trong vòng 5 ngày làm việc sau khi quay lại: giấy đăng ký kết hôn, giấy khai tử, giấy khai sinh. Trường hợp không cung cấp đầy đủ, số ngày nghỉ sẽ bị trừ vào phép năm.",
+    "summary": "nghỉ phép đặc biệt",
+    "hypothesis_questions": [
+      "giấy đăng ký kết hôn",
+      "giấy khai tử",
+      "giấy khai sinh",
+      "phép năm"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_dac_biet.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_dac_biet.md_parent_0",
+      "topic": "nghỉ phép đặc biệt",
+      "entities": [
+        "giấy đăng ký kết hôn",
+        "giấy khai tử",
+        "giấy khai sinh",
+        "phép năm"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Lưu ý\nPhép đặc biệt không cộng dồn và không chuyển sang năm sau. Ngày nghỉ được tính liên tục bao gồm cả ngày nghỉ cuối tuần nếu rơi vào giữa kỳ nghỉ._nghi_phep_dac_biet.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần lưu ý của tài liệu về chính sách nghỉ phép đặc biệt.\n\n## Lưu ý\nPhép đặc biệt không cộng dồn và không chuyển sang năm sau. Ngày nghỉ được tính liên tục bao gồm cả ngày nghỉ cuối tuần nếu rơi vào giữa kỳ nghỉ.",
+    "summary": "chính sách nghỉ phép",
+    "hypothesis_questions": [
+      "phép đặc biệt",
+      "nghỉ không cộng dồn",
+      "nghỉ cuối tuần"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_dac_biet.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_dac_biet.md_parent_0",
+      "topic": "chính sách nghỉ phép",
+      "entities": [
+        "phép đặc biệt",
+        "nghỉ không cộng dồn",
+        "nghỉ cuối tuần"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách nghỉ phép không lương\n> Phiên bản: 1.2 | Ngày hiệu lực: 01/07/2023 | Phòng ban: Nhân sự ## Điều kiện áp dụng\nNhân viên chính thức đã hết phép năm có thể xin nghỉ phép không lương._nghi_phep_khong_luong.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần điều kiện áp dụng của tài liệu về chính sách nghỉ phép không lương.\n\n# Chính sách nghỉ phép không lương\n> Phiên bản: 1.2 | Ngày hiệu lực: 01/07/2023 | Phòng ban: Nhân sự ## Điều kiện áp dụng\nNhân viên chính thức đã hết phép năm có thể xin nghỉ phép không lương.",
+    "summary": "nghỉ phép không lương",
+    "hypothesis_questions": [
+      "nhân viên chính thức",
+      "phép năm",
+      "quản lý trực tiếp"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_khong_luong.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_khong_luong.md_parent_0",
+      "topic": "nghỉ phép không lương",
+      "entities": [
+        "nhân viên chính thức",
+        "phép năm",
+        "quản lý trực tiếp"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Thời gian nghỉ phép không lương tối đa là **30 ngày** trong một năm dương lịch. Nghỉ phép không lương không được tính thâm niên. ## Quy trình phê duyệt\nĐơn xin nghỉ phép không lương phải được nộp trước ít nhất 7 ngày làm việc._nghi_phep_khong_luong.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về nghỉ phép không lương của tài liệu chính sách nhân sự.\n\nThời gian nghỉ phép không lương tối đa là **30 ngày** trong một năm dương lịch. Nghỉ phép không lương không được tính thâm niên. ## Quy trình phê duyệt\nĐơn xin nghỉ phép không lương phải được nộp trước ít nhất 7 ngày làm việc.",
+    "summary": "nghỉ phép không lương",
+    "hypothesis_questions": [
+      "nhân viên",
+      "thâm niên",
+      "đơn xin nghỉ",
+      "năm dương lịch"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_khong_luong.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_khong_luong.md_parent_0",
+      "topic": "nghỉ phép không lương",
+      "entities": [
+        "nhân viên",
+        "thâm niên",
+        "đơn xin nghỉ",
+        "năm dương lịch"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nghỉ từ 1-5 ngày: trưởng phòng phê duyệt. Nghỉ từ 6-15 ngày: cần thêm phê duyệt của Giám đốc Nhân sự. Nghỉ từ 16-30 ngày: cần phê duyệt của **Giám đốc điều hành (CEO)**._nghi_phep_khong_luong.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về quy trình phê duyệt nghỉ phép không lương.\n\nNghỉ từ 1-5 ngày: trưởng phòng phê duyệt. Nghỉ từ 6-15 ngày: cần thêm phê duyệt của Giám đốc Nhân sự. Nghỉ từ 16-30 ngày: cần phê duyệt của **Giám đốc điều hành (CEO)**.",
+    "summary": "quy trình nghỉ phép không lương",
+    "hypothesis_questions": [
+      "trưởng phòng",
+      "Giám đốc Nhân sự",
+      "Giám đốc điều hành",
+      "CEO"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_khong_luong.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_khong_luong.md_parent_0",
+      "topic": "quy trình nghỉ phép không lương",
+      "entities": [
+        "trưởng phòng",
+        "Giám đốc Nhân sự",
+        "Giám đốc điều hành",
+        "CEO"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Ảnh hưởng đến phúc lợi\nTrong thời gian nghỉ không lương, nhân viên không được hưởng lương và các khoản phụ cấp. Bảo hiểm y tế vẫn được duy trì nếu nghỉ dưới 14 ngày. Nghỉ trên 14 ngày, nhân viên cần tự đóng phần bảo hiểm của mình._nghi_phep_khong_luong.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về chính sách nghỉ việc không lương trong tài liệu hướng dẫn nhân sự.\n\n## Ảnh hưởng đến phúc lợi\nTrong thời gian nghỉ không lương, nhân viên không được hưởng lương và các khoản phụ cấp. Bảo hiểm y tế vẫn được duy trì nếu nghỉ dưới 14 ngày. Nghỉ trên 14 ngày, nhân viên cần tự đóng phần bảo hiểm của mình.",
+    "summary": "chính sách nghỉ việc không lương",
+    "hypothesis_questions": [
+      "nhân viên",
+      "bảo hiểm y tế",
+      "phụ cấp",
+      "nghỉ không lương"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_khong_luong.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_khong_luong.md_parent_0",
+      "topic": "chính sách nghỉ việc không lương",
+      "entities": [
+        "nhân viên",
+        "bảo hiểm y tế",
+        "phụ cấp",
+        "nghỉ không lương"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách nghỉ phép năm (Phiên bản 2023)\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/01/2023 | Phòng ban: Nhân sự ## Số ngày phép năm\nMỗi nhân viên chính thức được hưởng **12 ngày phép năm** có lương._nghi_phep_nam_v2023.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần đầu của tài liệu 'nghi_phep_nam_v2023.md', giới thiệu tổng quan về chính sách nghỉ phép năm.\n\n# Chính sách nghỉ phép năm (Phiên bản 2023)\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/01/2023 | Phòng ban: Nhân sự ## Số ngày phép năm\nMỗi nhân viên chính thức được hưởng **12 ngày phép năm** có lương.",
+    "summary": "nghỉ phép năm",
+    "hypothesis_questions": [
+      "nhân viên chính thức",
+      "12 ngày phép",
+      "phòng Nhân sự",
+      "01/01/2023"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_nam_v2023.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_nam_v2023.md_parent_0",
+      "topic": "nghỉ phép năm",
+      "entities": [
+        "nhân viên chính thức",
+        "12 ngày phép",
+        "phòng Nhân sự",
+        "01/01/2023"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Số ngày phép được tính theo năm dương lịch từ 01/01 đến 31/12. Nhân viên vào công ty giữa năm sẽ được tính pro-rata theo số tháng làm việc thực tế._nghi_phep_nam_v2023.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về nghỉ phép năm trong tài liệu chính sách nhân sự.\n\nSố ngày phép được tính theo năm dương lịch từ 01/01 đến 31/12. Nhân viên vào công ty giữa năm sẽ được tính pro-rata theo số tháng làm việc thực tế.",
+    "summary": "nghỉ phép năm",
+    "hypothesis_questions": [
+      "nhân viên",
+      "công ty",
+      "năm dương lịch",
+      "pro-rata"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_nam_v2023.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_nam_v2023.md_parent_0",
+      "topic": "nghỉ phép năm",
+      "entities": [
+        "nhân viên",
+        "công ty",
+        "năm dương lịch",
+        "pro-rata"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Thâm niên công tác\nNhân viên có thâm niên từ **5 năm trở lên** được cộng thêm **1 ngày phép** cho mỗi 5 năm làm việc liên tục. Ví dụ: nhân viên 10 năm thâm niên được 14 ngày phép._nghi_phep_nam_v2023.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về tính toán ngày nghỉ phép năm theo thâm niên công tác.\n\n## Thâm niên công tác\nNhân viên có thâm niên từ **5 năm trở lên** được cộng thêm **1 ngày phép** cho mỗi 5 năm làm việc liên tục. Ví dụ: nhân viên 10 năm thâm niên được 14 ngày phép.",
+    "summary": "nghỉ phép năm",
+    "hypothesis_questions": [
+      "nhân viên",
+      "thâm niên công tác",
+      "ngày phép"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_nam_v2023.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_nam_v2023.md_parent_0",
+      "topic": "nghỉ phép năm",
+      "entities": [
+        "nhân viên",
+        "thâm niên công tác",
+        "ngày phép"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Quy định sử dụng\nPhép năm phải được đăng ký trước ít nhất 3 ngày làm việc qua hệ thống HR Portal. Nghỉ phép từ 3 ngày trở lên cần được trưởng phòng phê duyệt._nghi_phep_nam_v2023.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định sử dụng về cách thức đăng ký và phê duyệt phép năm.\n\n## Quy định sử dụng\nPhép năm phải được đăng ký trước ít nhất 3 ngày làm việc qua hệ thống HR Portal. Nghỉ phép từ 3 ngày trở lên cần được trưởng phòng phê duyệt.",
+    "summary": "quy trình đăng ký phép năm",
+    "hypothesis_questions": [
+      "HR Portal",
+      "trưởng phòng",
+      "phép năm"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_nam_v2023.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_nam_v2023.md_parent_0",
+      "topic": "quy trình đăng ký phép năm",
+      "entities": [
+        "HR Portal",
+        "trưởng phòng",
+        "phép năm"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Phép năm không sử dụng hết có thể chuyển tối đa 5 ngày sang năm sau, hết hạn vào 31/03 năm kế tiếp._nghi_phep_nam_v2023.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về việc sử dụng và bảo lưu phép năm trong tài liệu hướng dẫn chính sách nghỉ phép.\n\nPhép năm không sử dụng hết có thể chuyển tối đa 5 ngày sang năm sau, hết hạn vào 31/03 năm kế tiếp.",
+    "summary": "chính sách nghỉ phép",
+    "hypothesis_questions": [
+      "phép năm",
+      "chuyển ngày phép",
+      "31/03"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_nam_v2023.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_nam_v2023.md_parent_0",
+      "topic": "chính sách nghỉ phép",
+      "entities": [
+        "phép năm",
+        "chuyển ngày phép",
+        "31/03"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách nghỉ phép năm (Phiên bản 2024)\n> Phiên bản: 2.0 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự ## Số ngày phép năm\nMỗi nhân viên chính thức được hưởng **15 ngày phép năm** có lương, tăng từ 12 ngày so với chính sách năm 2023._nghi_phep_nam_v2024.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần mở đầu của tài liệu về chính sách nghỉ phép năm, nêu rõ số ngày phép và các thông tin phiên bản.\n\n# Chính sách nghỉ phép năm (Phiên bản 2024)\n> Phiên bản: 2.0 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự ## Số ngày phép năm\nMỗi nhân viên chính thức được hưởng **15 ngày phép năm** có lương, tăng từ 12 ngày so với chính sách năm 2023.",
+    "summary": "nghỉ phép năm",
+    "hypothesis_questions": [
+      "Nhân sự",
+      "chính sách 2024",
+      "15 ngày phép"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_nam_v2024.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_nam_v2024.md_parent_0",
+      "topic": "nghỉ phép năm",
+      "entities": [
+        "Nhân sự",
+        "chính sách 2024",
+        "15 ngày phép"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Chính sách này thay thế hoàn toàn phiên bản 1.0 ban hành ngày 01/01/2023. ## Thâm niên công tác\nNhân viên có thâm niên từ **3 năm trở lên** được cộng thêm **1 ngày phép** cho mỗi 3 năm làm việc liên tục._nghi_phep_nam_v2024.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần giới thiệu và quy định về thâm niên công tác của tài liệu chính sách nghỉ phép năm.\n\nChính sách này thay thế hoàn toàn phiên bản 1.0 ban hành ngày 01/01/2023. ## Thâm niên công tác\nNhân viên có thâm niên từ **3 năm trở lên** được cộng thêm **1 ngày phép** cho mỗi 3 năm làm việc liên tục.",
+    "summary": "nghỉ phép năm",
+    "hypothesis_questions": [
+      "chính sách",
+      "thâm niên công tác",
+      "nhân viên",
+      "ngày phép"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_nam_v2024.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_nam_v2024.md_parent_0",
+      "topic": "nghỉ phép năm",
+      "entities": [
+        "chính sách",
+        "thâm niên công tác",
+        "nhân viên",
+        "ngày phép"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Ví dụ: nhân viên 9 năm thâm niên được 18 ngày phép (15 + 3). ## Quy định sử dụng\nPhép năm phải được đăng ký trước ít nhất 2 ngày làm việc qua hệ thống HR Portal. Nghỉ phép từ 5 ngày trở lên cần được trưởng phòng phê duyệt._nghi_phep_nam_v2024.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần giải thích quy định về số ngày phép năm và cách thức đăng ký nghỉ phép trong tài liệu hướng dẫn chính sách nghỉ phép.\n\nVí dụ: nhân viên 9 năm thâm niên được 18 ngày phép (15 + 3). ## Quy định sử dụng\nPhép năm phải được đăng ký trước ít nhất 2 ngày làm việc qua hệ thống HR Portal. Nghỉ phép từ 5 ngày trở lên cần được trưởng phòng phê duyệt.",
+    "summary": "nghỉ phép năm",
+    "hypothesis_questions": [
+      "nhân viên",
+      "thâm niên",
+      "HR Portal",
+      "trưởng phòng"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_nam_v2024.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_nam_v2024.md_parent_0",
+      "topic": "nghỉ phép năm",
+      "entities": [
+        "nhân viên",
+        "thâm niên",
+        "HR Portal",
+        "trưởng phòng"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Phép năm không sử dụng hết có thể chuyển tối đa 5 ngày sang năm sau, hết hạn vào 31/03 năm kế tiếp. Nhân viên cũng có thể yêu cầu thanh toán bằng tiền cho số ngày phép còn lại._nghi_phep_nam_v2024.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về việc sử dụng và xử lý phép năm chưa dùng hết trong tài liệu hướng dẫn chính sách nghỉ phép.\n\nPhép năm không sử dụng hết có thể chuyển tối đa 5 ngày sang năm sau, hết hạn vào 31/03 năm kế tiếp. Nhân viên cũng có thể yêu cầu thanh toán bằng tiền cho số ngày phép còn lại.",
+    "summary": "chính sách nghỉ phép",
+    "hypothesis_questions": [
+      "phép năm",
+      "nhân viên",
+      "31/03",
+      "thanh toán bằng tiền"
+    ],
+    "auto_metadata": {
+      "source": "nghi_phep_nam_v2024.md",
+      "chunk_type": "child",
+      "parent_id": "nghi_phep_nam_v2024.md_parent_0",
+      "topic": "chính sách nghỉ phép",
+      "entities": [
+        "phép năm",
+        "nhân viên",
+        "31/03",
+        "thanh toán bằng tiền"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách phân loại dữ liệu\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/06/2024 | Phòng ban: CNTT & An ninh thông tin_phan_loai_du_lieu.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần tiêu đề và thông tin phiên bản của tài liệu 'phan_loai_du_lieu.md'.\n\n# Chính sách phân loại dữ liệu\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/06/2024 | Phòng ban: CNTT & An ninh thông tin",
+    "summary": "phân loại dữ liệu",
+    "hypothesis_questions": [
+      "CNTT & An ninh thông tin"
+    ],
+    "auto_metadata": {
+      "source": "phan_loai_du_lieu.md",
+      "chunk_type": "child",
+      "parent_id": "phan_loai_du_lieu.md_parent_0",
+      "topic": "phân loại dữ liệu",
+      "entities": [
+        "CNTT & An ninh thông tin"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Bốn cấp độ phân loại\n| Cấp độ | Nhãn | Ví dụ |\n|--------|------|-------|\n| 1 | **Công khai** | Thông tin marketing, bài blog, tuyển dụng |\n| 2 | **Nội bộ** | Quy trình nội bộ, biên bản họp, danh bạ nhân viên |\n| 3 | **Bí mật** | Dữ liệu khách hàng, hợp đồng, chiến lược kinh doanh |\n| 4 | **Tối mật** | Mã nguồn core, bí mật thương mại, kế hoạch M&A |_phan_loai_du_lieu.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả phân loại dữ liệu theo mức độ nhạy cảm trong tài liệu hướng dẫn quản lý thông tin.\n\n## Bốn cấp độ phân loại\n| Cấp độ | Nhãn | Ví dụ |\n|--------|------|-------|\n| 1 | **Công khai** | Thông tin marketing, bài blog, tuyển dụng |\n| 2 | **Nội bộ** | Quy trình nội bộ, biên bản họp, danh bạ nhân viên |\n| 3 | **Bí mật** | Dữ liệu khách hàng, hợp đồng, chiến lược kinh doanh |\n| 4 | **Tối mật** | Mã nguồn core, bí mật thương mại, kế hoạch M&A |",
+    "summary": "phân loại dữ liệu",
+    "hypothesis_questions": [
+      "Công khai",
+      "Nội bộ",
+      "Bí mật",
+      "Tối mật"
+    ],
+    "auto_metadata": {
+      "source": "phan_loai_du_lieu.md",
+      "chunk_type": "child",
+      "parent_id": "phan_loai_du_lieu.md_parent_0",
+      "topic": "phân loại dữ liệu",
+      "entities": [
+        "Công khai",
+        "Nội bộ",
+        "Bí mật",
+        "Tối mật"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Quy tắc xử lý\n- **Công khai**: chia sẻ tự do, không hạn chế\n- **Nội bộ**: chỉ chia sẻ nội bộ, không ra ngoài công ty\n- **Bí mật**: mã hóa khi truyền, hạn chế quyền truy cập theo need-to-know\n- **Tối mật**: mã hóa end-to-end, truy cập cần phê duyệt Giám đốc CNTT, log tất cả truy cập_phan_loai_du_lieu.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy tắc xử lý dữ liệu theo các mức độ phân loại trong tài liệu về phân loại dữ liệu.\n\n## Quy tắc xử lý\n- **Công khai**: chia sẻ tự do, không hạn chế\n- **Nội bộ**: chỉ chia sẻ nội bộ, không ra ngoài công ty\n- **Bí mật**: mã hóa khi truyền, hạn chế quyền truy cập theo need-to-know\n- **Tối mật**: mã hóa end-to-end, truy cập cần phê duyệt Giám đốc CNTT, log tất cả truy cập",
+    "summary": "phân loại dữ liệu và xử lý thông tin",
+    "hypothesis_questions": [
+      "dữ liệu công khai",
+      "dữ liệu nội bộ",
+      "dữ liệu bí mật",
+      "dữ liệu tối mật",
+      "Giám đốc CNTT"
+    ],
+    "auto_metadata": {
+      "source": "phan_loai_du_lieu.md",
+      "chunk_type": "child",
+      "parent_id": "phan_loai_du_lieu.md_parent_0",
+      "topic": "phân loại dữ liệu và xử lý thông tin",
+      "entities": [
+        "dữ liệu công khai",
+        "dữ liệu nội bộ",
+        "dữ liệu bí mật",
+        "dữ liệu tối mật",
+        "Giám đốc CNTT"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Vi phạm\nVi phạm chính sách phân loại dữ liệu sẽ bị xử lý kỷ luật theo Quy chế kỷ luật công ty, mức cao nhất là sa thải và chịu trách nhiệm pháp lý._phan_loai_du_lieu.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả hậu quả khi vi phạm chính sách phân loại dữ liệu.\n\n## Vi phạm\nVi phạm chính sách phân loại dữ liệu sẽ bị xử lý kỷ luật theo Quy chế kỷ luật công ty, mức cao nhất là sa thải và chịu trách nhiệm pháp lý.",
+    "summary": "xử lý vi phạm chính sách",
+    "hypothesis_questions": [
+      "chính sách phân loại dữ liệu",
+      "quy chế kỷ luật",
+      "sa thải",
+      "trách nhiệm pháp lý"
+    ],
+    "auto_metadata": {
+      "source": "phan_loai_du_lieu.md",
+      "chunk_type": "child",
+      "parent_id": "phan_loai_du_lieu.md_parent_0",
+      "topic": "xử lý vi phạm chính sách",
+      "entities": [
+        "chính sách phân loại dữ liệu",
+        "quy chế kỷ luật",
+        "sa thải",
+        "trách nhiệm pháp lý"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách phụ cấp\n> Phiên bản: 2.1 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự ## Phụ cấp ăn trưa\nTất cả nhân viên được hưởng phụ cấp ăn trưa **1.000.000 VNĐ/tháng**, chi trả cùng kỳ lương._phu_cap.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong tài liệu 'phu_cap.md', thuộc phần chính sách phụ cấp ăn trưa.\n\n# Chính sách phụ cấp\n> Phiên bản: 2.1 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự ## Phụ cấp ăn trưa\nTất cả nhân viên được hưởng phụ cấp ăn trưa **1.000.000 VNĐ/tháng**, chi trả cùng kỳ lương.",
+    "summary": "phụ cấp ăn trưa",
+    "hypothesis_questions": [
+      "Nhân sự",
+      "phụ cấp ăn trưa",
+      "1.000.000 VNĐ",
+      "01/01/2024"
+    ],
+    "auto_metadata": {
+      "source": "phu_cap.md",
+      "chunk_type": "child",
+      "parent_id": "phu_cap.md_parent_0",
+      "topic": "phụ cấp ăn trưa",
+      "entities": [
+        "Nhân sự",
+        "phụ cấp ăn trưa",
+        "1.000.000 VNĐ",
+        "01/01/2024"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Phụ cấp này không áp dụng cho những ngày nghỉ phép, nghỉ ốm hoặc công tác ngoài. ## Phụ cấp đi lại\nNhân viên có tần suất công tác ngoài văn phòng trên 8 ngày/tháng được hưởng phụ cấp đi lại theo thực tế, tối đa **2.000.000 VNĐ/tháng**._phu_cap.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về phụ cấp đi lại trong tài liệu chính sách nhân sự.\n\nPhụ cấp này không áp dụng cho những ngày nghỉ phép, nghỉ ốm hoặc công tác ngoài. ## Phụ cấp đi lại\nNhân viên có tần suất công tác ngoài văn phòng trên 8 ngày/tháng được hưởng phụ cấp đi lại theo thực tế, tối đa **2.000.000 VNĐ/tháng**.",
+    "summary": "phụ cấp đi lại",
+    "hypothesis_questions": [
+      "nhân viên",
+      "phụ cấp đi lại",
+      "công tác ngoài văn phòng"
+    ],
+    "auto_metadata": {
+      "source": "phu_cap.md",
+      "chunk_type": "child",
+      "parent_id": "phu_cap.md_parent_0",
+      "topic": "phụ cấp đi lại",
+      "entities": [
+        "nhân viên",
+        "phụ cấp đi lại",
+        "công tác ngoài văn phòng"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Phải có chứng từ hợp lệ (vé xe, hóa đơn xăng, Grab receipt). ## Phụ cấp điện thoại\nNhân viên cấp Manager trở lên được hưởng phụ cấp điện thoại **500.000 VNĐ/tháng**. Nhân viên cấp Lead được hưởng 300.000 VNĐ/tháng._phu_cap.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về phụ cấp điện thoại và yêu cầu chứng từ trong tài liệu chính sách nội bộ.\n\nPhải có chứng từ hợp lệ (vé xe, hóa đơn xăng, Grab receipt). ## Phụ cấp điện thoại\nNhân viên cấp Manager trở lên được hưởng phụ cấp điện thoại **500.000 VNĐ/tháng**. Nhân viên cấp Lead được hưởng 300.000 VNĐ/tháng.",
+    "summary": "phụ cấp điện thoại và chứng từ thanh toán",
+    "hypothesis_questions": [
+      "Manager",
+      "Lead",
+      "phụ cấp điện thoại",
+      "vé xe",
+      "hóa đơn xăng",
+      "Grab receipt"
+    ],
+    "auto_metadata": {
+      "source": "phu_cap.md",
+      "chunk_type": "child",
+      "parent_id": "phu_cap.md_parent_0",
+      "topic": "phụ cấp điện thoại và chứng từ thanh toán",
+      "entities": [
+        "Manager",
+        "Lead",
+        "phụ cấp điện thoại",
+        "vé xe",
+        "hóa đơn xăng",
+        "Grab receipt"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Các cấp bậc khác không có phụ cấp điện thoại. ## Phụ cấp khác\nNhân viên làm việc ca đêm (sau 22h) được phụ cấp 30% lương giờ. Nhân viên làm thêm giờ cuối tuần được tính 200% lương giờ theo quy định pháp luật._phu_cap.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về các loại phụ cấp trong tài liệu chính sách nhân sự.\n\nCác cấp bậc khác không có phụ cấp điện thoại. ## Phụ cấp khác\nNhân viên làm việc ca đêm (sau 22h) được phụ cấp 30% lương giờ. Nhân viên làm thêm giờ cuối tuần được tính 200% lương giờ theo quy định pháp luật.",
+    "summary": "phụ cấp nhân viên",
+    "hypothesis_questions": [
+      "phụ cấp điện thoại",
+      "ca đêm",
+      "làm thêm giờ",
+      "lương giờ"
+    ],
+    "auto_metadata": {
+      "source": "phu_cap.md",
+      "chunk_type": "child",
+      "parent_id": "phu_cap.md_parent_0",
+      "topic": "phụ cấp nhân viên",
+      "entities": [
+        "phụ cấp điện thoại",
+        "ca đêm",
+        "làm thêm giờ",
+        "lương giờ"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách tạm ứng\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Tài chính ## Hạn mức tạm ứng\nNhân viên có thể tạm ứng tối đa **20.000.000 VNĐ** cho mỗi lần đề xuất._tam_ung.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần giới thiệu chính sách tạm ứng tại tài liệu về quy trình tài chính nội bộ.\n\n# Chính sách tạm ứng\n> Phiên bản: 1.0 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Tài chính ## Hạn mức tạm ứng\nNhân viên có thể tạm ứng tối đa **20.000.000 VNĐ** cho mỗi lần đề xuất.",
+    "summary": "tạm ứng",
+    "hypothesis_questions": [
+      "nhân viên",
+      "Phòng Tài chính",
+      "20.000.000 VNĐ",
+      "01/01/2024"
+    ],
+    "auto_metadata": {
+      "source": "tam_ung.md",
+      "chunk_type": "child",
+      "parent_id": "tam_ung.md_parent_0",
+      "topic": "tạm ứng",
+      "entities": [
+        "nhân viên",
+        "Phòng Tài chính",
+        "20.000.000 VNĐ",
+        "01/01/2024"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Tạm ứng phải ghi rõ mục đích: công tác, mua sắm, tổ chức sự kiện hoặc chi phí dự án. ## Thời hạn thanh toán\nKhoản tạm ứng phải được thanh toán (nộp chứng từ hoàn ứng) trong vòng **15 ngày** kể từ ngày nhận tiền._tam_ung.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về tạm ứng tài chính tại tài liệu hướng dẫn nội bộ.\n\nTạm ứng phải ghi rõ mục đích: công tác, mua sắm, tổ chức sự kiện hoặc chi phí dự án. ## Thời hạn thanh toán\nKhoản tạm ứng phải được thanh toán (nộp chứng từ hoàn ứng) trong vòng **15 ngày** kể từ ngày nhận tiền.",
+    "summary": "quy trình tạm ứng và thanh toán",
+    "hypothesis_questions": [
+      "tạm ứng",
+      "thanh toán",
+      "chứng từ hoàn ứng",
+      "mục đích tạm ứng"
+    ],
+    "auto_metadata": {
+      "source": "tam_ung.md",
+      "chunk_type": "child",
+      "parent_id": "tam_ung.md_parent_0",
+      "topic": "quy trình tạm ứng và thanh toán",
+      "entities": [
+        "tạm ứng",
+        "thanh toán",
+        "chứng từ hoàn ứng",
+        "mục đích tạm ứng"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Trường hợp công tác dài ngày, thời hạn tính từ ngày kết thúc chuyến công tác. ## Phạt quá hạn\nKhoản tạm ứng chưa thanh toán sau 15 ngày sẽ bị tính phí **2%/tháng** trên số tiền chưa hoàn ứng. Phí này được khấu trừ vào lương tháng kế tiếp._tam_ung.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về xử lý tạm ứng và phạt quá hạn trong tài liệu hướng dẫn tài chính nội bộ.\n\nTrường hợp công tác dài ngày, thời hạn tính từ ngày kết thúc chuyến công tác. ## Phạt quá hạn\nKhoản tạm ứng chưa thanh toán sau 15 ngày sẽ bị tính phí **2%/tháng** trên số tiền chưa hoàn ứng. Phí này được khấu trừ vào lương tháng kế tiếp.",
+    "summary": "quy định tạm ứng và phạt quá hạn",
+    "hypothesis_questions": [
+      "công tác dài ngày",
+      "tạm ứng",
+      "phí phạt",
+      "lương"
+    ],
+    "auto_metadata": {
+      "source": "tam_ung.md",
+      "chunk_type": "child",
+      "parent_id": "tam_ung.md_parent_0",
+      "topic": "quy định tạm ứng và phạt quá hạn",
+      "entities": [
+        "công tác dài ngày",
+        "tạm ứng",
+        "phí phạt",
+        "lương"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nhân viên có khoản tạm ứng chưa thanh toán sẽ không được phê duyệt tạm ứng mới. ## Phê duyệt\nTạm ứng dưới 5.000.000 VNĐ: trưởng phòng phê duyệt. Từ 5.000.000 VNĐ trở lên: cần thêm phê duyệt Kế toán trưởng._tam_ung.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về tạm ứng tài chính cho nhân viên.\n\nNhân viên có khoản tạm ứng chưa thanh toán sẽ không được phê duyệt tạm ứng mới. ## Phê duyệt\nTạm ứng dưới 5.000.000 VNĐ: trưởng phòng phê duyệt. Từ 5.000.000 VNĐ trở lên: cần thêm phê duyệt Kế toán trưởng.",
+    "summary": "quy trình tạm ứng",
+    "hypothesis_questions": [
+      "nhân viên",
+      "trưởng phòng",
+      "Kế toán trưởng"
+    ],
+    "auto_metadata": {
+      "source": "tam_ung.md",
+      "chunk_type": "child",
+      "parent_id": "tam_ung.md_parent_0",
+      "topic": "quy trình tạm ứng",
+      "entities": [
+        "nhân viên",
+        "trưởng phòng",
+        "Kế toán trưởng"
+      ],
+      "category": "finance",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách thử việc\n> Phiên bản: 1.2 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự ## Thời gian thử việc\nThời gian thử việc tiêu chuẩn là **60 ngày** kể từ ngày bắt đầu làm việc._thu_viec.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần đầu của tài liệu 'thu_viec.md', giới thiệu về thời gian thử việc theo chính sách nội bộ.\n\n# Chính sách thử việc\n> Phiên bản: 1.2 | Ngày hiệu lực: 01/01/2024 | Phòng ban: Nhân sự ## Thời gian thử việc\nThời gian thử việc tiêu chuẩn là **60 ngày** kể từ ngày bắt đầu làm việc.",
+    "summary": "thử việc",
+    "hypothesis_questions": [
+      "Nhân sự",
+      "60 ngày",
+      "01/01/2024",
+      "phiên bản 1.2"
+    ],
+    "auto_metadata": {
+      "source": "thu_viec.md",
+      "chunk_type": "child",
+      "parent_id": "thu_viec.md_parent_0",
+      "topic": "thử việc",
+      "entities": [
+        "Nhân sự",
+        "60 ngày",
+        "01/01/2024",
+        "phiên bản 1.2"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Đối với vị trí quản lý cấp cao (Manager trở lên), thời gian thử việc có thể kéo dài đến 90 ngày. ## Lương thử việc\nNhân viên thử việc được nhận **85% mức lương** của cấp bậc tương ứng theo bảng lương công ty._thu_viec.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về thời gian và mức lương thử việc cho các vị trí quản lý cấp cao trong tài liệu chính sách nhân sự.\n\nĐối với vị trí quản lý cấp cao (Manager trở lên), thời gian thử việc có thể kéo dài đến 90 ngày. ## Lương thử việc\nNhân viên thử việc được nhận **85% mức lương** của cấp bậc tương ứng theo bảng lương công ty.",
+    "summary": "chính sách thử việc",
+    "hypothesis_questions": [
+      "quản lý cấp cao",
+      "Manager",
+      "thời gian thử việc",
+      "lương thử việc",
+      "85%",
+      "bảng lương công ty"
+    ],
+    "auto_metadata": {
+      "source": "thu_viec.md",
+      "chunk_type": "child",
+      "parent_id": "thu_viec.md_parent_0",
+      "topic": "chính sách thử việc",
+      "entities": [
+        "quản lý cấp cao",
+        "Manager",
+        "thời gian thử việc",
+        "lương thử việc",
+        "85%",
+        "bảng lương công ty"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Phụ cấp ăn trưa được áp dụng đầy đủ từ ngày đầu tiên. ## Quyền lợi trong thử việc\nNhân viên thử việc **KHÔNG được nghỉ phép năm**. Trường hợp cần nghỉ việc riêng, nhân viên thử việc phải xin nghỉ không lương và được trưởng phòng phê duyệt._thu_viec.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về quyền lợi của nhân viên trong thời gian thử việc tại tài liệu chính sách nội bộ.\n\nPhụ cấp ăn trưa được áp dụng đầy đủ từ ngày đầu tiên. ## Quyền lợi trong thử việc\nNhân viên thử việc **KHÔNG được nghỉ phép năm**. Trường hợp cần nghỉ việc riêng, nhân viên thử việc phải xin nghỉ không lương và được trưởng phòng phê duyệt.",
+    "summary": "quyền lợi thử việc",
+    "hypothesis_questions": [
+      "nhân viên thử việc",
+      "phụ cấp ăn trưa",
+      "nghỉ phép năm",
+      "trưởng phòng"
+    ],
+    "auto_metadata": {
+      "source": "thu_viec.md",
+      "chunk_type": "child",
+      "parent_id": "thu_viec.md_parent_0",
+      "topic": "quyền lợi thử việc",
+      "entities": [
+        "nhân viên thử việc",
+        "phụ cấp ăn trưa",
+        "nghỉ phép năm",
+        "trưởng phòng"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nhân viên thử việc được tham gia bảo hiểm xã hội bắt buộc nhưng chưa được hưởng gói bảo hiểm sức khỏe PVI. ## Đánh giá thử việc\nQuản lý trực tiếp thực hiện đánh giá vào ngày thứ 30 (giữa kỳ) và ngày thứ 55 (cuối kỳ)._thu_viec.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về chính sách thử việc của tài liệu thu_viec.md.\n\nNhân viên thử việc được tham gia bảo hiểm xã hội bắt buộc nhưng chưa được hưởng gói bảo hiểm sức khỏe PVI. ## Đánh giá thử việc\nQuản lý trực tiếp thực hiện đánh giá vào ngày thứ 30 (giữa kỳ) và ngày thứ 55 (cuối kỳ).",
+    "summary": "chính sách thử việc",
+    "hypothesis_questions": [
+      "bảo hiểm xã hội",
+      "bảo hiểm PVI",
+      "đánh giá thử việc",
+      "quản lý trực tiếp"
+    ],
+    "auto_metadata": {
+      "source": "thu_viec.md",
+      "chunk_type": "child",
+      "parent_id": "thu_viec.md_parent_0",
+      "topic": "chính sách thử việc",
+      "entities": [
+        "bảo hiểm xã hội",
+        "bảo hiểm PVI",
+        "đánh giá thử việc",
+        "quản lý trực tiếp"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Kết quả đánh giá quyết định việc ký hợp đồng chính thức._thu_viec.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về kết thúc thời gian thử việc trong tài liệu hướng dẫn thử việc.\n\nKết quả đánh giá quyết định việc ký hợp đồng chính thức.",
+    "summary": "thử việc",
+    "hypothesis_questions": [
+      "hợp đồng chính thức",
+      "đánh giá thử việc"
+    ],
+    "auto_metadata": {
+      "source": "thu_viec.md",
+      "chunk_type": "child",
+      "parent_id": "thu_viec.md_parent_0",
+      "topic": "thử việc",
+      "entities": [
+        "hợp đồng chính thức",
+        "đánh giá thử việc"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách thưởng Tết\n> Phiên bản: 2.0 | Ngày hiệu lực: 01/11/2024 | Phòng ban: Nhân sự & Tài chính ## Mức thưởng tối thiểu\nTất cả nhân viên chính thức có thời gian làm việc từ 6 tháng trở lên được thưởng Tết tối thiểu **1 tháng lương**._thuong_tet.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần đầu tài liệu 'thuong_tet.md', trình bày chính sách thưởng Tết và điều kiện hưởng thưởng.\n\n# Chính sách thưởng Tết\n> Phiên bản: 2.0 | Ngày hiệu lực: 01/11/2024 | Phòng ban: Nhân sự & Tài chính ## Mức thưởng tối thiểu\nTất cả nhân viên chính thức có thời gian làm việc từ 6 tháng trở lên được thưởng Tết tối thiểu **1 tháng lương**.",
+    "summary": "thưởng Tết",
+    "hypothesis_questions": [
+      "Nhân sự",
+      "Tài chính",
+      "nhân viên chính thức"
+    ],
+    "auto_metadata": {
+      "source": "thuong_tet.md",
+      "chunk_type": "child",
+      "parent_id": "thuong_tet.md_parent_0",
+      "topic": "thưởng Tết",
+      "entities": [
+        "Nhân sự",
+        "Tài chính",
+        "nhân viên chính thức"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nhân viên dưới 6 tháng được hưởng pro-rata theo số tháng làm việc thực tế._thuong_tet.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về chính sách thưởng Tết cho nhân viên theo thời gian làm việc tại công ty.\n\nNhân viên dưới 6 tháng được hưởng pro-rata theo số tháng làm việc thực tế.",
+    "summary": "thưởng Tết",
+    "hypothesis_questions": [
+      "nhân viên",
+      "thưởng Tết",
+      "6 tháng",
+      "pro-rata"
+    ],
+    "auto_metadata": {
+      "source": "thuong_tet.md",
+      "chunk_type": "child",
+      "parent_id": "thuong_tet.md_parent_0",
+      "topic": "thưởng Tết",
+      "entities": [
+        "nhân viên",
+        "thưởng Tết",
+        "6 tháng",
+        "pro-rata"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Tiêu chí tính thưởng\nMức thưởng Tết được tính dựa trên hai yếu tố chính:\n- **Kết quả đánh giá hiệu suất cá nhân** (trọng số 60%): dựa trên kết quả đánh giá cuối năm\n- **Kết quả kinh doanh của công ty** (trọng số 40%): nếu công ty đạt/vượt chỉ tiêu doanh thu_thuong_tet.md_combined": {
+    "enriched_text": "Đoạn văn nằm ở phần mô tả cách tính mức thưởng Tết trong tài liệu quy định về chính sách thưởng.\n\n## Tiêu chí tính thưởng\nMức thưởng Tết được tính dựa trên hai yếu tố chính:\n- **Kết quả đánh giá hiệu suất cá nhân** (trọng số 60%): dựa trên kết quả đánh giá cuối năm\n- **Kết quả kinh doanh của công ty** (trọng số 40%): nếu công ty đạt/vượt chỉ tiêu doanh thu",
+    "summary": "thưởng Tết",
+    "hypothesis_questions": [
+      "thưởng Tết",
+      "hiệu suất cá nhân",
+      "doanh thu",
+      "kết quả kinh doanh"
+    ],
+    "auto_metadata": {
+      "source": "thuong_tet.md",
+      "chunk_type": "child",
+      "parent_id": "thuong_tet.md_parent_0",
+      "topic": "thưởng Tết",
+      "entities": [
+        "thưởng Tết",
+        "hiệu suất cá nhân",
+        "doanh thu",
+        "kết quả kinh doanh"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Thời gian chi trả\nThưởng Tết được chi trả trước ngày 25 tháng Chạp (âm lịch). Nhân viên nghỉ việc trước ngày chi trả sẽ không được hưởng thưởng Tết, trừ trường hợp nghỉ hưu hoặc hết hạn hợp đồng._thuong_tet.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về thời gian và điều kiện chi trả thưởng Tết.\n\n## Thời gian chi trả\nThưởng Tết được chi trả trước ngày 25 tháng Chạp (âm lịch). Nhân viên nghỉ việc trước ngày chi trả sẽ không được hưởng thưởng Tết, trừ trường hợp nghỉ hưu hoặc hết hạn hợp đồng.",
+    "summary": "thưởng Tết",
+    "hypothesis_questions": [
+      "nhân viên",
+      "thưởng Tết",
+      "ngày 25 tháng Chạp",
+      "nghỉ việc",
+      "nghỉ hưu",
+      "hết hạn hợp đồng"
+    ],
+    "auto_metadata": {
+      "source": "thuong_tet.md",
+      "chunk_type": "child",
+      "parent_id": "thuong_tet.md_parent_0",
+      "topic": "thưởng Tết",
+      "entities": [
+        "nhân viên",
+        "thưởng Tết",
+        "ngày 25 tháng Chạp",
+        "nghỉ việc",
+        "nghỉ hưu",
+        "hết hạn hợp đồng"
+      ],
+      "category": "hr",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "# Chính sách VPN và truy cập từ xa\n> Phiên bản: 1.3 | Ngày hiệu lực: 01/04/2024 | Phòng ban: CNTT ## Giao thức kết nối\nCông ty sử dụng **WireGuard VPN** với mã hóa **AES-256**. Tất cả kết nối từ xa bắt buộc qua VPN._vpn_truy_cap.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả giao thức kết nối của tài liệu về chính sách truy cập từ xa.\n\n# Chính sách VPN và truy cập từ xa\n> Phiên bản: 1.3 | Ngày hiệu lực: 01/04/2024 | Phòng ban: CNTT ## Giao thức kết nối\nCông ty sử dụng **WireGuard VPN** với mã hóa **AES-256**. Tất cả kết nối từ xa bắt buộc qua VPN.",
+    "summary": "Chính sách truy cập từ xa",
+    "hypothesis_questions": [
+      "WireGuard VPN",
+      "AES-256",
+      "CNTT"
+    ],
+    "auto_metadata": {
+      "source": "vpn_truy_cap.md",
+      "chunk_type": "child",
+      "parent_id": "vpn_truy_cap.md_parent_0",
+      "topic": "Chính sách truy cập từ xa",
+      "entities": [
+        "WireGuard VPN",
+        "AES-256",
+        "CNTT"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nhân viên tải cấu hình VPN từ IT Portal hoặc liên hệ helpdesk@cty.vn. ## Quản lý tài khoản VPN\nTài khoản VPN tự động bị **khóa sau 60 ngày không hoạt động**. Để kích hoạt lại, nhân viên cần gửi yêu cầu qua ticket IT kèm xác nhận của quản lý trực tiếp._vpn_truy_cap.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn truy cập VPN cho nhân viên trên tài liệu chính sách mạng.\n\nNhân viên tải cấu hình VPN từ IT Portal hoặc liên hệ helpdesk@cty.vn. ## Quản lý tài khoản VPN\nTài khoản VPN tự động bị **khóa sau 60 ngày không hoạt động**. Để kích hoạt lại, nhân viên cần gửi yêu cầu qua ticket IT kèm xác nhận của quản lý trực tiếp.",
+    "summary": "truy cap vpn va quan ly tai khoan",
+    "hypothesis_questions": [
+      "IT Portal",
+      "helpdesk@cty.vn",
+      "ticket IT",
+      "quản lý trực tiếp"
+    ],
+    "auto_metadata": {
+      "source": "vpn_truy_cap.md",
+      "chunk_type": "child",
+      "parent_id": "vpn_truy_cap.md_parent_0",
+      "topic": "truy cap vpn va quan ly tai khoan",
+      "entities": [
+        "IT Portal",
+        "helpdesk@cty.vn",
+        "ticket IT",
+        "quản lý trực tiếp"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Thời gian xử lý: 1-2 ngày làm việc._vpn_truy_cap.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần mô tả thời gian xử lý yêu cầu truy cập VPN.\n\nThời gian xử lý: 1-2 ngày làm việc.",
+    "summary": "thời gian xử lý truy cập VPN",
+    "hypothesis_questions": [
+      "VPN",
+      "thời gian xử lý",
+      "ngày làm việc"
+    ],
+    "auto_metadata": {
+      "source": "vpn_truy_cap.md",
+      "chunk_type": "child",
+      "parent_id": "vpn_truy_cap.md_parent_0",
+      "topic": "thời gian xử lý truy cập VPN",
+      "entities": [
+        "VPN",
+        "thời gian xử lý",
+        "ngày làm việc"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "## Quy định sử dụng\n- Không chia sẻ thông tin đăng nhập VPN\n- Ngắt kết nối VPN khi không sử dụng\n- Không sử dụng VPN cá nhân (NordVPN, ExpressVPN) trong mạng công ty\n- Phiên VPN tự động ngắt sau 12 giờ, cần đăng nhập lại_vpn_truy_cap.md_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định sử dụng tài nguyên công nghệ thông tin của tài liệu hướng dẫn truy cập VPN.\n\n## Quy định sử dụng\n- Không chia sẻ thông tin đăng nhập VPN\n- Ngắt kết nối VPN khi không sử dụng\n- Không sử dụng VPN cá nhân (NordVPN, ExpressVPN) trong mạng công ty\n- Phiên VPN tự động ngắt sau 12 giờ, cần đăng nhập lại",
+    "summary": "quy định sử dụng VPN",
+    "hypothesis_questions": [
+      "VPN",
+      "NordVPN",
+      "ExpressVPN"
+    ],
+    "auto_metadata": {
+      "source": "vpn_truy_cap.md",
+      "chunk_type": "child",
+      "parent_id": "vpn_truy_cap.md_parent_0",
+      "topic": "quy định sử dụng VPN",
+      "entities": [
+        "VPN",
+        "NordVPN",
+        "ExpressVPN"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "So tay An toan Lao dong va Phong chay\nAn toàn phòng cháy chữa cháy\nBình chữa cháy được đặt tại mỗi tầng, kiểm tra định kỳ 6 tháng một lần. Lối thoát hiểm phải luôn thông thoáng, không được để vật cản._so_tay_an_toan.pdf_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn an toàn lao động và phòng cháy chữa cháy của sổ tay.\n\nSo tay An toan Lao dong va Phong chay\nAn toàn phòng cháy chữa cháy\nBình chữa cháy được đặt tại mỗi tầng, kiểm tra định kỳ 6 tháng một lần. Lối thoát hiểm phải luôn thông thoáng, không được để vật cản.",
+    "summary": "An toàn lao động và phòng cháy chữa cháy",
+    "hypothesis_questions": [
+      "bình chữa cháy",
+      "lối thoát hiểm",
+      "kiểm tra định kỳ"
+    ],
+    "auto_metadata": {
+      "source": "so_tay_an_toan.pdf",
+      "chunk_type": "child",
+      "parent_id": "so_tay_an_toan.pdf_parent_0",
+      "topic": "An toàn lao động và phòng cháy chữa cháy",
+      "entities": [
+        "bình chữa cháy",
+        "lối thoát hiểm",
+        "kiểm tra định kỳ"
+      ],
+      "category": "policy",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Khi có cháy, tập trung tại bãi đỗ xe phía trước tòa nhà theo hướng dẫn. Sơ cứu y tế\nTủ thuốc sơ cứu đặt tại khu vực pantry mỗi tầng. Mỗi phòng ban cử ít nhất 1 nhân viên được tập huấn sơ cứu cơ bản._so_tay_an_toan.pdf_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần hướng dẫn quy trình ứng phó sự cố cháy nổ và sơ cứu y tế trong tài liệu an toàn.\n\nKhi có cháy, tập trung tại bãi đỗ xe phía trước tòa nhà theo hướng dẫn. Sơ cứu y tế\nTủ thuốc sơ cứu đặt tại khu vực pantry mỗi tầng. Mỗi phòng ban cử ít nhất 1 nhân viên được tập huấn sơ cứu cơ bản.",
+    "summary": "an toàn lao động",
+    "hypothesis_questions": [
+      "bãi đỗ xe",
+      "tủ thuốc sơ cứu",
+      "pantry",
+      "phòng ban",
+      "nhân viên"
+    ],
+    "auto_metadata": {
+      "source": "so_tay_an_toan.pdf",
+      "chunk_type": "child",
+      "parent_id": "so_tay_an_toan.pdf_parent_0",
+      "topic": "an toàn lao động",
+      "entities": [
+        "bãi đỗ xe",
+        "tủ thuốc sơ cứu",
+        "pantry",
+        "phòng ban",
+        "nhân viên"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "An toàn dữ liệu vật lý\nTài liệu mật phải được hủy bằng máy hủy giấy, không bỏ vào thùng rác thường. Phòng máy chủ chỉ cho phép nhân viên CNTT có thẻ truy cập ra vào._so_tay_an_toan.pdf_combined": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về an toàn dữ liệu vật lý trong tài liệu hướng dẫn an toàn.\n\nAn toàn dữ liệu vật lý\nTài liệu mật phải được hủy bằng máy hủy giấy, không bỏ vào thùng rác thường. Phòng máy chủ chỉ cho phép nhân viên CNTT có thẻ truy cập ra vào.",
+    "summary": "an toàn dữ liệu vật lý",
+    "hypothesis_questions": [
+      "tài liệu mật",
+      "máy hủy giấy",
+      "phòng máy chủ",
+      "nhân viên CNTT",
+      "thẻ truy cập"
+    ],
+    "auto_metadata": {
+      "source": "so_tay_an_toan.pdf",
+      "chunk_type": "child",
+      "parent_id": "so_tay_an_toan.pdf_parent_0",
+      "topic": "an toàn dữ liệu vật lý",
+      "entities": [
+        "tài liệu mật",
+        "máy hủy giấy",
+        "phòng máy chủ",
+        "nhân viên CNTT",
+        "thẻ truy cập"
+      ],
+      "category": "it",
+      "language": "vi"
+    },
+    "method": "combined"
+  },
+  "Nhân viên chính thức được nghỉ phép năm 12 ngày làm việc mỗi năm._policy.md_contextual": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định về nghỉ phép của tài liệu policy.md, nói về số ngày nghỉ phép năm dành cho nhân viên chính thức.\n\nNhân viên chính thức được nghỉ phép năm 12 ngày làm việc mỗi năm.",
+    "summary": "",
+    "hypothesis_questions": [],
+    "auto_metadata": {},
+    "method": "contextual"
+  },
+  "Mật khẩu phải thay đổi mỗi 90 ngày._it.md_contextual": {
+    "enriched_text": "Đoạn văn nằm trong phần quy định bảo mật của tài liệu it.md, nói về yêu cầu thay đổi mật khẩu định kỳ.\n\nMật khẩu phải thay đổi mỗi 90 ngày.",
+    "summary": "",
+    "hypothesis_questions": [],
+    "auto_metadata": {},
+    "method": "contextual"
+  }
+}
